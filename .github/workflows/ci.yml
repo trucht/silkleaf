@@ -1,0 +1,21 @@
+name: Check Sprout
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  local-build:
+    strategy:
+      matrix:
+        os: [macos-latest, ubuntu-latest]
+        node: [22, 24]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+      - run: npm run build
+      - run: npm test
+      - run: npm run check
+      - run: npm run pack:mac
+      - run: python3 test/native.py
