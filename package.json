@@ -1,0 +1,21 @@
+{
+  "name": "silkleaf-sprout",
+  "version": "0.9.0",
+  "description": "Build three Silkleaf color themes from one set of design tokens.",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=22.2.0" },
+  "bin": { "sprout": "bin/sprout.mjs" },
+  "scripts": {
+    "build": "node bin/sprout.mjs build",
+    "check": "node bin/sprout.mjs check",
+    "test": "node --test test/*.test.mjs",
+    "pack:mac": "node bin/sprout.mjs pack"
+  },
+  "silkleaf": {
+    "author": "Truc",
+    "publisher": "silkleaf-local",
+    "extension": "silkleaf",
+    "vscode": "^1.90.0"
+  }
+}

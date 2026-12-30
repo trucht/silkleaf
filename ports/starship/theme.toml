@@ -1,0 +1,27 @@
+# {{name}} | Standalone prompt example
+palette = "silkleaf_{{id}}"
+format = "$directory$git_branch$git_status$character"
+add_newline = false
+
+[palettes.silkleaf_{{id}}]
+leaf = "{{leaf}}"
+bamboo = "{{accent}}"
+sun = "{{highlight}}"
+ribbon = "{{warm}}"
+ink = "{{foreground}}"
+
+[directory]
+style = "bold bamboo"
+format = "[$path]($style) "
+
+[git_branch]
+format = "[($branch)]($style) "
+style = "leaf"
+
+[git_status]
+format = "([$all_status$ahead_behind]($style) )"
+style = "sun"
+
+[character]
+success_symbol = "[❯](bold leaf)"
+error_symbol = "[✗](bold ribbon)"

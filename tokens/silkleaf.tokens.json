@@ -1,0 +1,3036 @@
+{
+  "$description": "Silkleaf · Glow, Blush and Hush. Each mode uses the same color roles. The original 17 keys per mode are tracked in the Silkleaf token metadata.",
+  "glow": {
+    "$description": "Ink & Terracotta",
+    "background": {
+      "$description": "Surfaces and boundaries",
+      "base": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9568627450980393,
+            0.9803921568627451,
+            1
+          ],
+          "alpha": 1,
+          "hex": "#F4FAFF"
+        },
+        "$description": "Main editor and terminal background",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved",
+            "source": "base"
+          }
+        }
+      },
+      "surface": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9215686274509803,
+            0.9490196078431372,
+            0.9490196078431372
+          ],
+          "alpha": 1,
+          "hex": "#EBF2F2"
+        },
+        "$description": "Sidebars and adjacent panels",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved",
+            "source": "panel"
+          }
+        }
+      },
+      "overlay": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1,
+            1,
+            1
+          ],
+          "alpha": 1,
+          "hex": "#FFFFFF"
+        },
+        "$description": "Menus, completions and popovers",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "line": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9137254901960784,
+            0.9529411764705882,
+            0.9333333333333333
+          ],
+          "alpha": 1,
+          "hex": "#E9F3EE"
+        },
+        "$description": "Current line background",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved",
+            "source": "line"
+          }
+        }
+      },
+      "border": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.7843137254901961,
+            0.8470588235294118,
+            0.8470588235294118
+          ],
+          "alpha": 1,
+          "hex": "#C8D8D8"
+        },
+        "$description": "Decorative divider. Use the focus color for active controls.",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      }
+    },
+    "text": {
+      "$description": "Text",
+      "primary": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.16470588235294117,
+            0.25098039215686274,
+            0.3215686274509804
+          ],
+          "alpha": 1,
+          "hex": "#2A4052"
+        },
+        "$description": "Main labels and body copy",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved",
+            "source": "text"
+          }
+        }
+      },
+      "muted": {
+        "$type": "color",
+        "$value": "{glow.syntax.comment}",
+        "$description": "Quiet labels, hints and line numbers",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "subtle": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.25098039215686274,
+            0.34901960784313724,
+            0.3764705882352941
+          ],
+          "alpha": 1,
+          "hex": "#405960"
+        },
+        "$description": "Secondary labels and paths",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      }
+    },
+    "identity": {
+      "$description": "Identity",
+      "bamboo": {
+        "$type": "color",
+        "$value": "{glow.syntax.keyword}",
+        "$description": "Bamboo leaves, shared with keywords",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "silk": {
+        "$type": "color",
+        "$value": "{glow.syntax.string}",
+        "$description": "Soft silk, shared with strings",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "sunlight": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.5333333333333333,
+            0.33725490196078434,
+            0.09803921568627451
+          ],
+          "alpha": 1,
+          "hex": "#885619"
+        },
+        "$description": "Afternoon sunlight or the glow of fireflies",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "ribbon": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.615686274509804,
+            0.20784313725490197,
+            0.2823529411764706
+          ],
+          "alpha": 1,
+          "hex": "#9D3548"
+        },
+        "$description": "Burgundy ribbon for filled labels",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "onRibbon": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1,
+            0.9450980392156862,
+            0.8
+          ],
+          "alpha": 1,
+          "hex": "#FFF1CC"
+        },
+        "$description": "Lettering on the burgundy ribbon",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "accent": {
+        "$type": "color",
+        "$value": "{glow.syntax.function}",
+        "$description": "Primary action fill and active elements",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      }
+    },
+    "interaction": {
+      "$description": "Interactions",
+      "hover": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.8901960784313725,
+            0.9372549019607843,
+            0.9215686274509803
+          ],
+          "alpha": 1,
+          "hex": "#E3EFEB"
+        },
+        "$description": "Hovered rows and items",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "selection": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.8705882352941177,
+            0.9294117647058824,
+            0.8901960784313725
+          ],
+          "alpha": 1,
+          "hex": "#DEEDE3"
+        },
+        "$description": "Selected text background",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved",
+            "source": "selection"
+          }
+        }
+      },
+      "focus": {
+        "$type": "color",
+        "$value": "{glow.identity.ribbon}",
+        "$description": "Keyboard focus outline",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "cursor": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.043137254901960784,
+            0.2980392156862745,
+            0.25098039215686274
+          ],
+          "alpha": 1,
+          "hex": "#0B4C40"
+        },
+        "$description": "Text insertion point",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved",
+            "source": "cursor"
+          }
+        }
+      },
+      "match": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9607843137254902,
+            0.8588235294117647,
+            0.6509803921568628
+          ],
+          "alpha": 1,
+          "hex": "#F5DBA6"
+        },
+        "$description": "Current search result background",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "onMatch": {
+        "$type": "color",
+        "$value": "{glow.syntax.type}",
+        "$description": "Text on the current search result",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "onAccent": {
+        "$type": "color",
+        "$value": "{glow.background.base}",
+        "$description": "Text on a filled accent surface",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      }
+    },
+    "syntax": {
+      "$description": "Syntax",
+      "keyword": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.34509803921568627,
+            0.4392156862745098,
+            0.10980392156862745
+          ],
+          "alpha": 1,
+          "hex": "#58701C"
+        },
+        "$description": "Keywords and control flow",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved",
+            "source": "keyword"
+          }
+        }
+      },
+      "function": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.043137254901960784,
+            0.2980392156862745,
+            0.25098039215686274
+          ],
+          "alpha": 1,
+          "hex": "#0B4C40"
+        },
+        "$description": "Functions and methods",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved",
+            "source": "function"
+          }
+        }
+      },
+      "parameter": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.2980392156862745,
+            0.37254901960784315,
+            0.403921568627451
+          ],
+          "alpha": 1,
+          "hex": "#4C5F67"
+        },
+        "$description": "Parameters and arguments",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved",
+            "source": "parameter"
+          }
+        }
+      },
+      "type": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.12549019607843137,
+            0.16862745098039217,
+            0.1450980392156863
+          ],
+          "alpha": 1,
+          "hex": "#202B25"
+        },
+        "$description": "Classes, interfaces and type names",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved",
+            "source": "type"
+          }
+        }
+      },
+      "variable": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.16470588235294117,
+            0.25098039215686274,
+            0.3215686274509804
+          ],
+          "alpha": 1,
+          "hex": "#2A4052"
+        },
+        "$description": "Variables and local bindings",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved",
+            "source": "variable"
+          }
+        }
+      },
+      "property": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.27450980392156865,
+            0.38823529411764707,
+            0.16470588235294117
+          ],
+          "alpha": 1,
+          "hex": "#46632A"
+        },
+        "$description": "Fields and object properties",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved",
+            "source": "property"
+          }
+        }
+      },
+      "number": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.596078431372549,
+            0.30980392156862746,
+            0.21568627450980393
+          ],
+          "alpha": 1,
+          "hex": "#984F37"
+        },
+        "$description": "Numeric literals",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved",
+            "source": "number"
+          }
+        }
+      },
+      "string": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.47058823529411764,
+            0.36470588235294116,
+            0.21176470588235294
+          ],
+          "alpha": 1,
+          "hex": "#785D36"
+        },
+        "$description": "Strings and text literals",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved",
+            "source": "string"
+          }
+        }
+      },
+      "constant": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.596078431372549,
+            0.30980392156862746,
+            0.21568627450980393
+          ],
+          "alpha": 1,
+          "hex": "#984F37"
+        },
+        "$description": "Named constants and enum members",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved",
+            "source": "constant"
+          }
+        }
+      },
+      "operator": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.3254901960784314,
+            0.3843137254901961,
+            0.3411764705882353
+          ],
+          "alpha": 1,
+          "hex": "#536257"
+        },
+        "$description": "Operators",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved",
+            "source": "operator"
+          }
+        }
+      },
+      "comment": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.33725490196078434,
+            0.4196078431372549,
+            0.4549019607843137
+          ],
+          "alpha": 1,
+          "hex": "#566B74"
+        },
+        "$description": "Comments and documentation",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved",
+            "source": "comment"
+          }
+        }
+      }
+    },
+    "status": {
+      "$description": "Feedback",
+      "success": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.19607843137254902,
+            0.396078431372549,
+            0.25882352941176473
+          ],
+          "alpha": 1,
+          "hex": "#326542"
+        },
+        "$description": "Successful actions",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "warning": {
+        "$type": "color",
+        "$value": "{glow.identity.sunlight}",
+        "$description": "Warnings",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "error": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.6392156862745098,
+            0.19607843137254902,
+            0.25098039215686274
+          ],
+          "alpha": 1,
+          "hex": "#A33240"
+        },
+        "$description": "Errors and diagnostics",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "info": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.22745098039215686,
+            0.3803921568627451,
+            0.4980392156862745
+          ],
+          "alpha": 1,
+          "hex": "#3A617F"
+        },
+        "$description": "Informational messages",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      }
+    },
+    "git": {
+      "$description": "Version control",
+      "added": {
+        "$type": "color",
+        "$value": "{glow.status.success}",
+        "$description": "Added files and plus signs",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "modified": {
+        "$type": "color",
+        "$value": "{glow.status.warning}",
+        "$description": "Modified files and change markers",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "deleted": {
+        "$type": "color",
+        "$value": "{glow.status.error}",
+        "$description": "Deleted files and minus signs",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "addedBg": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.8862745098039215,
+            0.9450980392156862,
+            0.8901960784313725
+          ],
+          "alpha": 1,
+          "hex": "#E2F1E3"
+        },
+        "$description": "Added lines",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "modifiedBg": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9725490196078431,
+            0.9333333333333333,
+            0.8509803921568627
+          ],
+          "alpha": 1,
+          "hex": "#F8EED9"
+        },
+        "$description": "Changed lines",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "deletedBg": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.984313725490196,
+            0.9019607843137255,
+            0.9019607843137255
+          ],
+          "alpha": 1,
+          "hex": "#FBE6E6"
+        },
+        "$description": "Removed lines",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      }
+    },
+    "ansi": {
+      "$description": "Terminal colors",
+      "black": {
+        "$type": "color",
+        "$value": "{glow.syntax.type}",
+        "$description": "ANSI 0 · black",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "red": {
+        "$type": "color",
+        "$value": "{glow.status.error}",
+        "$description": "ANSI 1 · red",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "green": {
+        "$type": "color",
+        "$value": "{glow.status.success}",
+        "$description": "ANSI 2 · green",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "yellow": {
+        "$type": "color",
+        "$value": "{glow.status.warning}",
+        "$description": "ANSI 3 · yellow",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "blue": {
+        "$type": "color",
+        "$value": "{glow.status.info}",
+        "$description": "ANSI 4 · blue",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "magenta": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.4745098039215686,
+            0.25882352941176473,
+            0.4235294117647059
+          ],
+          "alpha": 1,
+          "hex": "#79426C"
+        },
+        "$description": "ANSI 5 · magenta",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "cyan": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.08627450980392157,
+            0.4,
+            0.4196078431372549
+          ],
+          "alpha": 1,
+          "hex": "#16666B"
+        },
+        "$description": "ANSI 6 · cyan",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "white": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.34901960784313724,
+            0.403921568627451,
+            0.4117647058823529
+          ],
+          "alpha": 1,
+          "hex": "#596769"
+        },
+        "$description": "ANSI 7 · white",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "brightBlack": {
+        "$type": "color",
+        "$value": "{glow.syntax.comment}",
+        "$description": "ANSI 8 · bright black",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "brightRed": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.7294117647058823,
+            0.23137254901960785,
+            0.23921568627450981
+          ],
+          "alpha": 1,
+          "hex": "#BA3B3D"
+        },
+        "$description": "ANSI 9 · bright red",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "brightGreen": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.28627450980392155,
+            0.4470588235294118,
+            0.10588235294117647
+          ],
+          "alpha": 1,
+          "hex": "#49721B"
+        },
+        "$description": "ANSI 10 · bright green",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "brightYellow": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.611764705882353,
+            0.36470588235294116,
+            0.07058823529411765
+          ],
+          "alpha": 1,
+          "hex": "#9C5D12"
+        },
+        "$description": "ANSI 11 · bright yellow",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "brightBlue": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.2235294117647059,
+            0.4196078431372549,
+            0.6235294117647059
+          ],
+          "alpha": 1,
+          "hex": "#396B9F"
+        },
+        "$description": "ANSI 12 · bright blue",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "brightMagenta": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.5607843137254902,
+            0.3137254901960784,
+            0.4980392156862745
+          ],
+          "alpha": 1,
+          "hex": "#8F507F"
+        },
+        "$description": "ANSI 13 · bright magenta",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "brightCyan": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.01568627450980392,
+            0.45098039215686275,
+            0.4666666666666667
+          ],
+          "alpha": 1,
+          "hex": "#047377"
+        },
+        "$description": "ANSI 14 · bright cyan",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "brightWhite": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.23921568627450981,
+            0.3176470588235294,
+            0.2980392156862745
+          ],
+          "alpha": 1,
+          "hex": "#3D514C"
+        },
+        "$description": "ANSI 15 · bright white",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      }
+    }
+  },
+  "blush": {
+    "$description": "Sunlit Bamboo",
+    "background": {
+      "$description": "Surfaces and boundaries",
+      "base": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.26666666666666666,
+            0.35294117647058826,
+            0.3058823529411765
+          ],
+          "alpha": 1,
+          "hex": "#445A4E"
+        },
+        "$description": "Main editor and terminal background",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved",
+            "source": "base"
+          }
+        }
+      },
+      "surface": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.2235294117647059,
+            0.3058823529411765,
+            0.25882352941176473
+          ],
+          "alpha": 1,
+          "hex": "#394E42"
+        },
+        "$description": "Sidebars and adjacent panels",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved",
+            "source": "panel"
+          }
+        }
+      },
+      "overlay": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.2,
+            0.27450980392156865,
+            0.23529411764705882
+          ],
+          "alpha": 1,
+          "hex": "#33463C"
+        },
+        "$description": "Menus, completions and popovers",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "line": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.23921568627450981,
+            0.3176470588235294,
+            0.27058823529411763
+          ],
+          "alpha": 1,
+          "hex": "#3D5145"
+        },
+        "$description": "Current line background",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved",
+            "source": "line"
+          }
+        }
+      },
+      "border": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.40784313725490196,
+            0.5058823529411764,
+            0.4470588235294118
+          ],
+          "alpha": 1,
+          "hex": "#688172"
+        },
+        "$description": "Decorative divider. Use the focus color for active controls.",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      }
+    },
+    "text": {
+      "$description": "Text",
+      "primary": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9450980392156862,
+            0.9647058823529412,
+            0.9137254901960784
+          ],
+          "alpha": 1,
+          "hex": "#F1F6E9"
+        },
+        "$description": "Main labels and body copy",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved",
+            "source": "text"
+          }
+        }
+      },
+      "muted": {
+        "$type": "color",
+        "$value": "{blush.syntax.comment}",
+        "$description": "Quiet labels, hints and line numbers",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "subtle": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.8392156862745098,
+            0.8823529411764706,
+            0.803921568627451
+          ],
+          "alpha": 1,
+          "hex": "#D6E1CD"
+        },
+        "$description": "Secondary labels and paths",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      }
+    },
+    "identity": {
+      "$description": "Identity",
+      "bamboo": {
+        "$type": "color",
+        "$value": "{blush.syntax.keyword}",
+        "$description": "Bamboo leaves, shared with keywords",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "silk": {
+        "$type": "color",
+        "$value": "{blush.syntax.string}",
+        "$description": "Soft silk, shared with strings",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "sunlight": {
+        "$type": "color",
+        "$value": "{blush.syntax.type}",
+        "$description": "Afternoon sunlight or the glow of fireflies",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "ribbon": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.615686274509804,
+            0.20784313725490197,
+            0.2823529411764706
+          ],
+          "alpha": 1,
+          "hex": "#9D3548"
+        },
+        "$description": "Burgundy ribbon for filled labels",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "onRibbon": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1,
+            0.9450980392156862,
+            0.8
+          ],
+          "alpha": 1,
+          "hex": "#FFF1CC"
+        },
+        "$description": "Lettering on the burgundy ribbon",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "accent": {
+        "$type": "color",
+        "$value": "{blush.syntax.function}",
+        "$description": "Primary action fill and active elements",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      }
+    },
+    "interaction": {
+      "$description": "Interactions",
+      "hover": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.21176470588235294,
+            0.29411764705882354,
+            0.25098039215686274
+          ],
+          "alpha": 1,
+          "hex": "#364B40"
+        },
+        "$description": "Hovered rows and items",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "selection": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.18823529411764706,
+            0.2823529411764706,
+            0.2235294117647059
+          ],
+          "alpha": 1,
+          "hex": "#304839"
+        },
+        "$description": "Selected text background",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved",
+            "source": "selection"
+          }
+        }
+      },
+      "focus": {
+        "$type": "color",
+        "$value": "{blush.syntax.constant}",
+        "$description": "Keyboard focus outline",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "cursor": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.615686274509804,
+            0.8784313725490196,
+            0.6784313725490196
+          ],
+          "alpha": 1,
+          "hex": "#9DE0AD"
+        },
+        "$description": "Text insertion point",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved",
+            "source": "cursor"
+          }
+        }
+      },
+      "match": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9647058823529412,
+            0.8117647058823529,
+            0.5333333333333333
+          ],
+          "alpha": 1,
+          "hex": "#F6CF88"
+        },
+        "$description": "Current search result background",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "onMatch": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.1607843137254902,
+            0.21176470588235294,
+            0.13725490196078433
+          ],
+          "alpha": 1,
+          "hex": "#293623"
+        },
+        "$description": "Text on the current search result",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "onAccent": {
+        "$type": "color",
+        "$value": "{blush.background.base}",
+        "$description": "Text on a filled accent surface",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      }
+    },
+    "syntax": {
+      "$description": "Syntax",
+      "keyword": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.8117647058823529,
+            0.9137254901960784,
+            0.5294117647058824
+          ],
+          "alpha": 1,
+          "hex": "#CFE987"
+        },
+        "$description": "Keywords and control flow",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved",
+            "source": "keyword"
+          }
+        }
+      },
+      "function": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.615686274509804,
+            0.8784313725490196,
+            0.6784313725490196
+          ],
+          "alpha": 1,
+          "hex": "#9DE0AD"
+        },
+        "$description": "Functions and methods",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved",
+            "source": "function"
+          }
+        }
+      },
+      "parameter": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.803921568627451,
+            0.8313725490196079,
+            0.7568627450980392
+          ],
+          "alpha": 1,
+          "hex": "#CDD4C1"
+        },
+        "$description": "Parameters and arguments",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved",
+            "source": "parameter"
+          }
+        }
+      },
+      "type": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1,
+            0.8980392156862745,
+            0.6274509803921569
+          ],
+          "alpha": 1,
+          "hex": "#FFE5A0"
+        },
+        "$description": "Classes, interfaces and type names",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved",
+            "source": "type"
+          }
+        }
+      },
+      "variable": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9450980392156862,
+            0.9647058823529412,
+            0.9137254901960784
+          ],
+          "alpha": 1,
+          "hex": "#F1F6E9"
+        },
+        "$description": "Variables and local bindings",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved",
+            "source": "variable"
+          }
+        }
+      },
+      "property": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.8392156862745098,
+            0.9254901960784314,
+            0.7450980392156863
+          ],
+          "alpha": 1,
+          "hex": "#D6ECBE"
+        },
+        "$description": "Fields and object properties",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved",
+            "source": "property"
+          }
+        }
+      },
+      "number": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1,
+            0.7490196078431373,
+            0.5137254901960784
+          ],
+          "alpha": 1,
+          "hex": "#FFBF83"
+        },
+        "$description": "Numeric literals",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved",
+            "source": "number"
+          }
+        }
+      },
+      "string": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9607843137254902,
+            0.9176470588235294,
+            0.7568627450980392
+          ],
+          "alpha": 1,
+          "hex": "#F5EAC1"
+        },
+        "$description": "Strings and text literals",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved",
+            "source": "string"
+          }
+        }
+      },
+      "constant": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9607843137254902,
+            0.7607843137254902,
+            0.7529411764705882
+          ],
+          "alpha": 1,
+          "hex": "#F5C2C0"
+        },
+        "$description": "Named constants and enum members",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved",
+            "source": "constant"
+          }
+        }
+      },
+      "operator": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.8627450980392157,
+            0.8980392156862745,
+            0.8392156862745098
+          ],
+          "alpha": 1,
+          "hex": "#DCE5D6"
+        },
+        "$description": "Operators",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved",
+            "source": "operator"
+          }
+        }
+      },
+      "comment": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.7372549019607844,
+            0.8117647058823529,
+            0.7450980392156863
+          ],
+          "alpha": 1,
+          "hex": "#BCCFBE"
+        },
+        "$description": "Comments and documentation",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved",
+            "source": "comment"
+          }
+        }
+      }
+    },
+    "status": {
+      "$description": "Feedback",
+      "success": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.6705882352941176,
+            0.9098039215686274,
+            0.6039215686274509
+          ],
+          "alpha": 1,
+          "hex": "#ABE89A"
+        },
+        "$description": "Successful actions",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "warning": {
+        "$type": "color",
+        "$value": "{blush.identity.sunlight}",
+        "$description": "Warnings",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "error": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1,
+            0.7450980392156863,
+            0.7568627450980392
+          ],
+          "alpha": 1,
+          "hex": "#FFBEC1"
+        },
+        "$description": "Errors and diagnostics",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "info": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.7098039215686275,
+            0.8588235294117647,
+            0.9529411764705882
+          ],
+          "alpha": 1,
+          "hex": "#B5DBF3"
+        },
+        "$description": "Informational messages",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      }
+    },
+    "git": {
+      "$description": "Version control",
+      "added": {
+        "$type": "color",
+        "$value": "{blush.status.success}",
+        "$description": "Added files and plus signs",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "modified": {
+        "$type": "color",
+        "$value": "{blush.status.warning}",
+        "$description": "Modified files and change markers",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "deleted": {
+        "$type": "color",
+        "$value": "{blush.status.error}",
+        "$description": "Deleted files and minus signs",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "addedBg": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.18823529411764706,
+            0.3058823529411765,
+            0.2235294117647059
+          ],
+          "alpha": 1,
+          "hex": "#304E39"
+        },
+        "$description": "Added lines",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "modifiedBg": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.3254901960784314,
+            0.2823529411764706,
+            0.19215686274509805
+          ],
+          "alpha": 1,
+          "hex": "#534831"
+        },
+        "$description": "Changed lines",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "deletedBg": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.3333333333333333,
+            0.23137254901960785,
+            0.23921568627450981
+          ],
+          "alpha": 1,
+          "hex": "#553B3D"
+        },
+        "$description": "Removed lines",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      }
+    },
+    "ansi": {
+      "$description": "Terminal colors",
+      "black": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.7215686274509804,
+            0.8156862745098039,
+            0.7529411764705882
+          ],
+          "alpha": 1,
+          "hex": "#B8D0C0"
+        },
+        "$description": "ANSI 0 · black",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "red": {
+        "$type": "color",
+        "$value": "{blush.status.error}",
+        "$description": "ANSI 1 · red",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "green": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.7058823529411765,
+            0.9058823529411765,
+            0.611764705882353
+          ],
+          "alpha": 1,
+          "hex": "#B4E79C"
+        },
+        "$description": "ANSI 2 · green",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "yellow": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9686274509803922,
+            0.8235294117647058,
+            0.5058823529411764
+          ],
+          "alpha": 1,
+          "hex": "#F7D281"
+        },
+        "$description": "ANSI 3 · yellow",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "blue": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.7098039215686275,
+            0.8352941176470589,
+            0.9686274509803922
+          ],
+          "alpha": 1,
+          "hex": "#B5D5F7"
+        },
+        "$description": "ANSI 4 · blue",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "magenta": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.8901960784313725,
+            0.7607843137254902,
+            0.9019607843137255
+          ],
+          "alpha": 1,
+          "hex": "#E3C2E6"
+        },
+        "$description": "ANSI 5 · magenta",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "cyan": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.5882352941176471,
+            0.8784313725490196,
+            0.8313725490196079
+          ],
+          "alpha": 1,
+          "hex": "#96E0D4"
+        },
+        "$description": "ANSI 6 · cyan",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "white": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.8941176470588236,
+            0.9137254901960784,
+            0.8666666666666667
+          ],
+          "alpha": 1,
+          "hex": "#E4E9DD"
+        },
+        "$description": "ANSI 7 · white",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "brightBlack": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.8117647058823529,
+            0.8627450980392157,
+            0.803921568627451
+          ],
+          "alpha": 1,
+          "hex": "#CFDCCD"
+        },
+        "$description": "ANSI 8 · bright black",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "brightRed": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1,
+            0.8156862745098039,
+            0.7647058823529411
+          ],
+          "alpha": 1,
+          "hex": "#FFD0C3"
+        },
+        "$description": "ANSI 9 · bright red",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "brightGreen": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.803921568627451,
+            0.9607843137254902,
+            0.6588235294117647
+          ],
+          "alpha": 1,
+          "hex": "#CDF5A8"
+        },
+        "$description": "ANSI 10 · bright green",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "brightYellow": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1,
+            0.9411764705882353,
+            0.6941176470588235
+          ],
+          "alpha": 1,
+          "hex": "#FFF0B1"
+        },
+        "$description": "ANSI 11 · bright yellow",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "brightBlue": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.8117647058823529,
+            0.8745098039215686,
+            1
+          ],
+          "alpha": 1,
+          "hex": "#CFDFFF"
+        },
+        "$description": "ANSI 12 · bright blue",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "brightMagenta": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9450980392156862,
+            0.8235294117647058,
+            0.9254901960784314
+          ],
+          "alpha": 1,
+          "hex": "#F1D2EC"
+        },
+        "$description": "ANSI 13 · bright magenta",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "brightCyan": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.7411764705882353,
+            0.9450980392156862,
+            0.8941176470588236
+          ],
+          "alpha": 1,
+          "hex": "#BDF1E4"
+        },
+        "$description": "ANSI 14 · bright cyan",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "brightWhite": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1,
+            0.9764705882352941,
+            0.9137254901960784
+          ],
+          "alpha": 1,
+          "hex": "#FFF9E9"
+        },
+        "$description": "ANSI 15 · bright white",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      }
+    }
+  },
+  "hush": {
+    "$description": "Moonlit Bamboo",
+    "background": {
+      "$description": "Surfaces and boundaries",
+      "base": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.07058823529411765,
+            0.12549019607843137,
+            0.12941176470588237
+          ],
+          "alpha": 1,
+          "hex": "#122021"
+        },
+        "$description": "Main editor and terminal background",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved",
+            "source": "base"
+          }
+        }
+      },
+      "surface": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.08627450980392157,
+            0.1411764705882353,
+            0.1450980392156863
+          ],
+          "alpha": 1,
+          "hex": "#162425"
+        },
+        "$description": "Sidebars and adjacent panels",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved",
+            "source": "panel"
+          }
+        }
+      },
+      "overlay": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.11372549019607843,
+            0.18823529411764706,
+            0.19215686274509805
+          ],
+          "alpha": 1,
+          "hex": "#1D3031"
+        },
+        "$description": "Menus, completions and popovers",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "line": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.13333333333333333,
+            0.2,
+            0.2
+          ],
+          "alpha": 1,
+          "hex": "#223333"
+        },
+        "$description": "Current line background",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved",
+            "source": "line"
+          }
+        }
+      },
+      "border": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.2196078431372549,
+            0.3137254901960784,
+            0.3215686274509804
+          ],
+          "alpha": 1,
+          "hex": "#385052"
+        },
+        "$description": "Decorative divider. Use the focus color for active controls.",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      }
+    },
+    "text": {
+      "$description": "Text",
+      "primary": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.8509803921568627,
+            0.8980392156862745,
+            0.8588235294117647
+          ],
+          "alpha": 1,
+          "hex": "#D9E5DB"
+        },
+        "$description": "Main labels and body copy",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved",
+            "source": "text"
+          }
+        }
+      },
+      "muted": {
+        "$type": "color",
+        "$value": "{hush.syntax.comment}",
+        "$description": "Quiet labels, hints and line numbers",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "subtle": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.7058823529411765,
+            0.7843137254901961,
+            0.7607843137254902
+          ],
+          "alpha": 1,
+          "hex": "#B4C8C2"
+        },
+        "$description": "Secondary labels and paths",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      }
+    },
+    "identity": {
+      "$description": "Identity",
+      "bamboo": {
+        "$type": "color",
+        "$value": "{hush.syntax.keyword}",
+        "$description": "Bamboo leaves, shared with keywords",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "silk": {
+        "$type": "color",
+        "$value": "{hush.syntax.string}",
+        "$description": "Soft silk, shared with strings",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "sunlight": {
+        "$type": "color",
+        "$value": "{hush.syntax.number}",
+        "$description": "Afternoon sunlight or the glow of fireflies",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "ribbon": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.615686274509804,
+            0.20784313725490197,
+            0.2823529411764706
+          ],
+          "alpha": 1,
+          "hex": "#9D3548"
+        },
+        "$description": "Burgundy ribbon for filled labels",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "onRibbon": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1,
+            0.9450980392156862,
+            0.8
+          ],
+          "alpha": 1,
+          "hex": "#FFF1CC"
+        },
+        "$description": "Lettering on the burgundy ribbon",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "accent": {
+        "$type": "color",
+        "$value": "{hush.syntax.function}",
+        "$description": "Primary action fill and active elements",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      }
+    },
+    "interaction": {
+      "$description": "Interactions",
+      "hover": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.14901960784313725,
+            0.2196078431372549,
+            0.22745098039215686
+          ],
+          "alpha": 1,
+          "hex": "#26383A"
+        },
+        "$description": "Hovered rows and items",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "selection": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.1607843137254902,
+            0.23921568627450981,
+            0.23529411764705882
+          ],
+          "alpha": 1,
+          "hex": "#293D3C"
+        },
+        "$description": "Selected text background",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved",
+            "source": "selection"
+          }
+        }
+      },
+      "focus": {
+        "$type": "color",
+        "$value": "{hush.syntax.constant}",
+        "$description": "Keyboard focus outline",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "cursor": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.6078431372549019,
+            0.8352941176470589,
+            0.6980392156862745
+          ],
+          "alpha": 1,
+          "hex": "#9BD5B2"
+        },
+        "$description": "Text insertion point",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved",
+            "source": "cursor"
+          }
+        }
+      },
+      "match": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9254901960784314,
+            0.8431372549019608,
+            0.5333333333333333
+          ],
+          "alpha": 1,
+          "hex": "#ECD788"
+        },
+        "$description": "Current search result background",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "onMatch": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.08235294117647059,
+            0.15294117647058825,
+            0.13333333333333333
+          ],
+          "alpha": 1,
+          "hex": "#152722"
+        },
+        "$description": "Text on the current search result",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "onAccent": {
+        "$type": "color",
+        "$value": "{hush.background.base}",
+        "$description": "Text on a filled accent surface",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      }
+    },
+    "syntax": {
+      "$description": "Syntax",
+      "keyword": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.6941176470588235,
+            0.8156862745098039,
+            0.5529411764705883
+          ],
+          "alpha": 1,
+          "hex": "#B1D08D"
+        },
+        "$description": "Keywords and control flow",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved",
+            "source": "keyword"
+          }
+        }
+      },
+      "function": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.6078431372549019,
+            0.8352941176470589,
+            0.6980392156862745
+          ],
+          "alpha": 1,
+          "hex": "#9BD5B2"
+        },
+        "$description": "Functions and methods",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved",
+            "source": "function"
+          }
+        }
+      },
+      "parameter": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.6509803921568628,
+            0.7411764705882353,
+            0.7647058823529411
+          ],
+          "alpha": 1,
+          "hex": "#A6BDC3"
+        },
+        "$description": "Parameters and arguments",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved",
+            "source": "parameter"
+          }
+        }
+      },
+      "type": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.8392156862745098,
+            0.9137254901960784,
+            0.9294117647058824
+          ],
+          "alpha": 1,
+          "hex": "#D6E9ED"
+        },
+        "$description": "Classes, interfaces and type names",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved",
+            "source": "type"
+          }
+        }
+      },
+      "variable": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.8509803921568627,
+            0.8980392156862745,
+            0.8588235294117647
+          ],
+          "alpha": 1,
+          "hex": "#D9E5DB"
+        },
+        "$description": "Variables and local bindings",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved",
+            "source": "variable"
+          }
+        }
+      },
+      "property": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.7686274509803922,
+            0.8627450980392157,
+            0.6901960784313725
+          ],
+          "alpha": 1,
+          "hex": "#C4DCB0"
+        },
+        "$description": "Fields and object properties",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved",
+            "source": "property"
+          }
+        }
+      },
+      "number": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9568627450980393,
+            0.8980392156862745,
+            0.5254901960784314
+          ],
+          "alpha": 1,
+          "hex": "#F4E586"
+        },
+        "$description": "Numeric literals",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved",
+            "source": "number"
+          }
+        }
+      },
+      "string": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.8901960784313725,
+            0.8666666666666667,
+            0.7176470588235294
+          ],
+          "alpha": 1,
+          "hex": "#E3DDB7"
+        },
+        "$description": "Strings and text literals",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved",
+            "source": "string"
+          }
+        }
+      },
+      "constant": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.8980392156862745,
+            0.6313725490196078,
+            0.49019607843137253
+          ],
+          "alpha": 1,
+          "hex": "#E5A17D"
+        },
+        "$description": "Named constants and enum members",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved",
+            "source": "constant"
+          }
+        }
+      },
+      "operator": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.7450980392156863,
+            0.792156862745098,
+            0.7490196078431373
+          ],
+          "alpha": 1,
+          "hex": "#BECABF"
+        },
+        "$description": "Operators",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved",
+            "source": "operator"
+          }
+        }
+      },
+      "comment": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.5725490196078431,
+            0.6745098039215687,
+            0.6901960784313725
+          ],
+          "alpha": 1,
+          "hex": "#92ACB0"
+        },
+        "$description": "Comments and documentation",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved",
+            "source": "comment"
+          }
+        }
+      }
+    },
+    "status": {
+      "$description": "Feedback",
+      "success": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.6431372549019608,
+            0.8549019607843137,
+            0.5803921568627451
+          ],
+          "alpha": 1,
+          "hex": "#A4DA94"
+        },
+        "$description": "Successful actions",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "warning": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9372549019607843,
+            0.7803921568627451,
+            0.5019607843137255
+          ],
+          "alpha": 1,
+          "hex": "#EFC780"
+        },
+        "$description": "Warnings",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "error": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9411764705882353,
+            0.6078431372549019,
+            0.5803921568627451
+          ],
+          "alpha": 1,
+          "hex": "#F09B94"
+        },
+        "$description": "Errors and diagnostics",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "info": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.6274509803921569,
+            0.788235294117647,
+            0.9019607843137255
+          ],
+          "alpha": 1,
+          "hex": "#A0C9E6"
+        },
+        "$description": "Informational messages",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      }
+    },
+    "git": {
+      "$description": "Version control",
+      "added": {
+        "$type": "color",
+        "$value": "{hush.status.success}",
+        "$description": "Added files and plus signs",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "modified": {
+        "$type": "color",
+        "$value": "{hush.status.warning}",
+        "$description": "Modified files and change markers",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "deleted": {
+        "$type": "color",
+        "$value": "{hush.status.error}",
+        "$description": "Deleted files and minus signs",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "addedBg": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.09411764705882353,
+            0.20784313725490197,
+            0.1568627450980392
+          ],
+          "alpha": 1,
+          "hex": "#183528"
+        },
+        "$description": "Added lines",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "modifiedBg": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.2196078431372549,
+            0.18823529411764706,
+            0.12549019607843137
+          ],
+          "alpha": 1,
+          "hex": "#383020"
+        },
+        "$description": "Changed lines",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "deletedBg": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.24313725490196078,
+            0.15294117647058825,
+            0.16862745098039217
+          ],
+          "alpha": 1,
+          "hex": "#3E272B"
+        },
+        "$description": "Removed lines",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      }
+    },
+    "ansi": {
+      "$description": "Terminal colors",
+      "black": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.5176470588235295,
+            0.6235294117647059,
+            0.6078431372549019
+          ],
+          "alpha": 1,
+          "hex": "#849F9B"
+        },
+        "$description": "ANSI 0 · black",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "red": {
+        "$type": "color",
+        "$value": "{hush.status.error}",
+        "$description": "ANSI 1 · red",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "green": {
+        "$type": "color",
+        "$value": "{hush.status.success}",
+        "$description": "ANSI 2 · green",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "yellow": {
+        "$type": "color",
+        "$value": "{hush.status.warning}",
+        "$description": "ANSI 3 · yellow",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "blue": {
+        "$type": "color",
+        "$value": "{hush.status.info}",
+        "$description": "ANSI 4 · blue",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "magenta": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.8392156862745098,
+            0.6745098039215687,
+            0.8
+          ],
+          "alpha": 1,
+          "hex": "#D6ACCC"
+        },
+        "$description": "ANSI 5 · magenta",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "cyan": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.5019607843137255,
+            0.8117647058823529,
+            0.7607843137254902
+          ],
+          "alpha": 1,
+          "hex": "#80CFC2"
+        },
+        "$description": "ANSI 6 · cyan",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "white": {
+        "$type": "color",
+        "$value": "{hush.text.primary}",
+        "$description": "ANSI 7 · white",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "brightBlack": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.6470588235294118,
+            0.7254901960784313,
+            0.7098039215686275
+          ],
+          "alpha": 1,
+          "hex": "#A5B9B5"
+        },
+        "$description": "ANSI 8 · bright black",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "brightRed": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            1,
+            0.7215686274509804,
+            0.6588235294117647
+          ],
+          "alpha": 1,
+          "hex": "#FFB8A8"
+        },
+        "$description": "ANSI 9 · bright red",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "brightGreen": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.7647058823529411,
+            0.9137254901960784,
+            0.6274509803921569
+          ],
+          "alpha": 1,
+          "hex": "#C3E9A0"
+        },
+        "$description": "ANSI 10 · bright green",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "brightYellow": {
+        "$type": "color",
+        "$value": "{hush.syntax.number}",
+        "$description": "ANSI 11 · bright yellow",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "brightBlue": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.7607843137254902,
+            0.8588235294117647,
+            0.9568627450980393
+          ],
+          "alpha": 1,
+          "hex": "#C2DBF4"
+        },
+        "$description": "ANSI 12 · bright blue",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "brightMagenta": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9333333333333333,
+            0.788235294117647,
+            0.8901960784313725
+          ],
+          "alpha": 1,
+          "hex": "#EEC9E3"
+        },
+        "$description": "ANSI 13 · bright magenta",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "brightCyan": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.6392156862745098,
+            0.9176470588235294,
+            0.8588235294117647
+          ],
+          "alpha": 1,
+          "hex": "#A3EADB"
+        },
+        "$description": "ANSI 14 · bright cyan",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      },
+      "brightWhite": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.9882352941176471,
+            0.9725490196078431,
+            0.9098039215686274
+          ],
+          "alpha": 1,
+          "hex": "#FCF8E8"
+        },
+        "$description": "ANSI 15 · bright white",
+        "$extensions": {
+          "silkleaf": {
+            "status": "approved"
+          }
+        }
+      }
+    }
+  }
+}

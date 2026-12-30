@@ -1,0 +1,1 @@
+--color=bg:{{background}},fg:{{foreground}},bg+:{{selection}},fg+:{{foreground}},hl:{{leaf}},hl+:{{highlight}},gutter:{{background}},pointer:{{warm}},marker:{{accent}},border:{{muted}},spinner:{{accent}},info:{{muted}},prompt:{{accent}},header:{{light}},preview-bg:{{surface}},preview-fg:{{foreground}}

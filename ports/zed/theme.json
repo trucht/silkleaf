@@ -1,0 +1,424 @@
+{
+  "name": "{{name}}",
+  "appearance": "{{appearance}}",
+  "style": {
+    "background": "{{background.base}}",
+    "editor.background": "{{background.base}}",
+    "editor.gutter.background": "{{background.base}}",
+    "tab.active_background": "{{background.base}}",
+    "terminal.background": "{{background.base}}",
+    "terminal.ansi.background": "{{background.base}}",
+    "toolbar.background": "{{background.base}}",
+    "text": "{{text.primary}}",
+    "icon": "{{text.primary}}",
+    "editor.foreground": "{{text.primary}}",
+    "editor.active_line_number": "{{identity.sunlight}}",
+    "terminal.foreground": "{{text.primary}}",
+    "terminal.bright_foreground": "{{text.primary}}",
+    "surface.background": "{{background.surface}}",
+    "panel.background": "{{background.surface}}",
+    "status_bar.background": "{{background.surface}}",
+    "tab_bar.background": "{{background.surface}}",
+    "tab.inactive_background": "{{background.surface}}",
+    "title_bar.background": "{{background.surface}}",
+    "title_bar.inactive_background": "{{background.surface}}",
+    "elevated_surface.background": "{{background.overlay}}",
+    "element.background": "{{background.overlay}}",
+    "editor.subheader.background": "{{background.overlay}}",
+    "border": "{{background.border}}",
+    "border.variant": "{{background.border}}",
+    "border.disabled": "{{background.border}}",
+    "pane_group.border": "{{background.border}}",
+    "panel.indent_guide": "{{background.border}}",
+    "editor.indent_guide": "{{background.border}}",
+    "editor.wrap_guide": "{{background.border}}",
+    "editor.invisible": "{{background.border}}",
+    "scrollbar.thumb.border": "{{background.border}}",
+    "scrollbar.track.border": "{{background.border}}",
+    "text.disabled": "{{text.muted}}",
+    "icon.disabled": "{{text.muted}}",
+    "element.disabled": "{{background.surface}}",
+    "ghost_element.disabled": "{{background.surface}}",
+    "panel.indent_guide_active": "{{text.muted}}",
+    "panel.indent_guide_hover": "{{text.muted}}",
+    "editor.indent_guide_active": "{{text.muted}}",
+    "editor.active_wrap_guide": "{{text.muted}}",
+    "text.muted": "{{syntax.comment}}",
+    "text.placeholder": "{{text.subtle}}",
+    "icon.muted": "{{syntax.comment}}",
+    "icon.placeholder": "{{text.subtle}}",
+    "editor.line_number": "{{syntax.comment}}",
+    "terminal.dim_foreground": "{{syntax.comment}}",
+    "text.accent": "{{identity.accent}}",
+    "icon.accent": "{{identity.accent}}",
+    "border.focused": "{{interaction.focus}}",
+    "border.selected": "{{interaction.focus}}",
+    "pane.focused_border": "{{interaction.focus}}",
+    "panel.focused_border": "{{interaction.focus}}",
+    "link_text.hover": "{{identity.accent}}",
+    "element.selected": "{{interaction.selection}}",
+    "element.active": "{{interaction.selection}}",
+    "ghost_element.selected": "{{interaction.selection}}",
+    "ghost_element.active": "{{interaction.selection}}",
+    "element.hover": "{{interaction.hover}}",
+    "ghost_element.hover": "{{interaction.hover}}",
+    "editor.highlighted_line.background": "{{interaction.hover}}",
+    "editor.active_line.background": "{{background.line}}",
+    "border.transparent": "{{background.base|alpha:0}}",
+    "ghost_element.background": "{{background.base|alpha:0}}",
+    "scrollbar.track.background": "{{background.base|alpha:0}}",
+    "drop_target.background": "{{status.info|alpha:18}}",
+    "editor.document_highlight.read_background": "{{interaction.selection|alpha:72}}",
+    "editor.document_highlight.write_background": "{{interaction.selection|alpha:72}}",
+    "editor.document_highlight.bracket_background": "{{interaction.selection|alpha:72}}",
+    "search.match_background": "{{interaction.match|alpha:24}}",
+    "scrollbar.thumb.background": "{{syntax.comment|alpha:32}}",
+    "scrollbar.thumb.hover_background": "{{syntax.comment|alpha:53}}",
+    "error": "{{status.error}}",
+    "error.background": "{{status.error|alpha:12}}",
+    "error.border": "{{status.error|alpha:42}}",
+    "deleted": "{{git.deleted}}",
+    "deleted.background": "{{git.deletedBg}}",
+    "deleted.border": "{{status.error|alpha:42}}",
+    "created": "{{git.added}}",
+    "created.background": "{{git.addedBg}}",
+    "created.border": "{{status.success|alpha:42}}",
+    "success": "{{status.success}}",
+    "success.background": "{{status.success|alpha:12}}",
+    "success.border": "{{status.success|alpha:42}}",
+    "warning": "{{status.warning}}",
+    "warning.background": "{{status.warning|alpha:12}}",
+    "warning.border": "{{status.warning|alpha:42}}",
+    "conflict": "{{status.warning}}",
+    "conflict.background": "{{status.warning|alpha:12}}",
+    "conflict.border": "{{status.warning|alpha:42}}",
+    "info": "{{status.info}}",
+    "info.background": "{{status.info|alpha:12}}",
+    "info.border": "{{status.info|alpha:42}}",
+    "modified": "{{git.modified}}",
+    "modified.background": "{{git.modifiedBg}}",
+    "modified.border": "{{git.modified|alpha:42}}",
+    "hint": "{{ansi.cyan}}",
+    "hint.background": "{{ansi.cyan|alpha:12}}",
+    "hint.border": "{{ansi.cyan|alpha:42}}",
+    "renamed": "{{git.modified}}",
+    "renamed.background": "{{git.modifiedBg}}",
+    "renamed.border": "{{git.modified|alpha:42}}",
+    "hidden": "{{syntax.comment}}",
+    "hidden.background": "{{syntax.comment|alpha:12}}",
+    "hidden.border": "{{syntax.comment|alpha:42}}",
+    "unreachable": "{{syntax.comment}}",
+    "unreachable.background": "{{syntax.comment|alpha:12}}",
+    "unreachable.border": "{{syntax.comment|alpha:42}}",
+    "ignored": "{{syntax.comment}}",
+    "ignored.background": "{{syntax.comment|alpha:12}}",
+    "ignored.border": "{{syntax.comment|alpha:42}}",
+    "predictive": "{{syntax.comment}}",
+    "predictive.background": "{{syntax.comment|alpha:12}}",
+    "predictive.border": "{{syntax.comment|alpha:42}}",
+    "terminal.ansi.black": "{{ansi.black}}",
+    "terminal.ansi.red": "{{ansi.red}}",
+    "terminal.ansi.green": "{{ansi.green}}",
+    "terminal.ansi.yellow": "{{ansi.yellow}}",
+    "terminal.ansi.blue": "{{ansi.blue}}",
+    "terminal.ansi.magenta": "{{ansi.magenta}}",
+    "terminal.ansi.cyan": "{{ansi.cyan}}",
+    "terminal.ansi.white": "{{ansi.white}}",
+    "terminal.ansi.bright_black": "{{ansi.brightBlack}}",
+    "terminal.ansi.bright_red": "{{ansi.brightRed}}",
+    "terminal.ansi.bright_green": "{{ansi.brightGreen}}",
+    "terminal.ansi.bright_yellow": "{{ansi.brightYellow}}",
+    "terminal.ansi.bright_blue": "{{ansi.brightBlue}}",
+    "terminal.ansi.bright_magenta": "{{ansi.brightMagenta}}",
+    "terminal.ansi.bright_cyan": "{{ansi.brightCyan}}",
+    "terminal.ansi.bright_white": "{{ansi.brightWhite}}",
+    "accents": [
+      "{{identity.accent}}",
+      "{{identity.bamboo}}",
+      "{{identity.sunlight}}",
+      "{{syntax.constant}}",
+      "{{status.info}}",
+      "{{syntax.type}}"
+    ],
+    "players": [
+      {
+        "cursor": "{{interaction.cursor}}",
+        "background": "{{identity.accent}}",
+        "selection": "{{interaction.selection}}"
+      },
+      {
+        "cursor": "{{status.info}}",
+        "background": "{{status.info}}",
+        "selection": "{{status.info|alpha:23}}"
+      },
+      {
+        "cursor": "{{ansi.magenta}}",
+        "background": "{{ansi.magenta}}",
+        "selection": "{{ansi.magenta|alpha:23}}"
+      },
+      {
+        "cursor": "{{status.success}}",
+        "background": "{{status.success}}",
+        "selection": "{{status.success|alpha:23}}"
+      },
+      {
+        "cursor": "{{status.warning}}",
+        "background": "{{status.warning}}",
+        "selection": "{{status.warning|alpha:23}}"
+      },
+      {
+        "cursor": "{{ansi.cyan}}",
+        "background": "{{ansi.cyan}}",
+        "selection": "{{ansi.cyan|alpha:23}}"
+      }
+    ],
+    "syntax": {
+      "variable": {
+        "color": "{{syntax.variable}}"
+      },
+      "punctuation": {
+        "color": "{{text.primary}}"
+      },
+      "punctuation.bracket": {
+        "color": "{{text.primary}}"
+      },
+      "punctuation.delimiter": {
+        "color": "{{text.primary}}"
+      },
+      "punctuation.list_marker": {
+        "color": "{{text.primary}}"
+      },
+      "operator": {
+        "color": "{{syntax.operator}}"
+      },
+      "text": {
+        "color": "{{text.primary}}"
+      },
+      "embedded": {
+        "color": "{{text.primary}}"
+      },
+      "keyword": {
+        "color": "{{syntax.keyword}}"
+      },
+      "keyword.modifier": {
+        "color": "{{syntax.keyword}}"
+      },
+      "keyword.directive": {
+        "color": "{{syntax.keyword}}"
+      },
+      "keyword.control": {
+        "color": "{{syntax.keyword}}"
+      },
+      "keyword.operator": {
+        "color": "{{syntax.operator}}"
+      },
+      "keyword.import": {
+        "color": "{{syntax.keyword}}"
+      },
+      "keyword.return": {
+        "color": "{{syntax.keyword}}"
+      },
+      "keyword.type": {
+        "color": "{{syntax.keyword}}"
+      },
+      "keyword.function": {
+        "color": "{{syntax.keyword}}"
+      },
+      "keyword.conditional": {
+        "color": "{{syntax.keyword}}"
+      },
+      "conditional": {
+        "color": "{{syntax.keyword}}"
+      },
+      "repeat": {
+        "color": "{{syntax.keyword}}"
+      },
+      "preproc": {
+        "color": "{{syntax.keyword}}"
+      },
+      "variable.builtin": {
+        "color": "{{syntax.keyword}}"
+      },
+      "variable.special": {
+        "color": "{{syntax.keyword}}"
+      },
+      "string.escape": {
+        "color": "{{syntax.keyword}}"
+      },
+      "punctuation.special": {
+        "color": "{{syntax.keyword}}"
+      },
+      "comment": {
+        "color": "{{syntax.comment}}"
+      },
+      "comment.doc": {
+        "color": "{{syntax.comment}}"
+      },
+      "comment.documentation": {
+        "color": "{{syntax.comment}}"
+      },
+      "number": {
+        "color": "{{syntax.number}}"
+      },
+      "boolean": {
+        "color": "{{syntax.constant}}"
+      },
+      "constant": {
+        "color": "{{syntax.constant}}"
+      },
+      "constant.builtin": {
+        "color": "{{syntax.constant}}"
+      },
+      "constant.macro": {
+        "color": "{{syntax.constant}}"
+      },
+      "float": {
+        "color": "{{syntax.number}}"
+      },
+      "variable.parameter": {
+        "color": "{{syntax.parameter}}"
+      },
+      "parameter": {
+        "color": "{{syntax.parameter}}"
+      },
+      "property": {
+        "color": "{{syntax.property}}"
+      },
+      "variable.member": {
+        "color": "{{syntax.property}}"
+      },
+      "attribute": {
+        "color": "{{syntax.parameter}}"
+      },
+      "tag.attribute": {
+        "color": "{{syntax.parameter}}"
+      },
+      "label": {
+        "color": "{{syntax.parameter}}"
+      },
+      "function": {
+        "color": "{{syntax.function}}"
+      },
+      "function.call": {
+        "color": "{{syntax.function}}"
+      },
+      "function.method": {
+        "color": "{{syntax.function}}"
+      },
+      "function.method.call": {
+        "color": "{{syntax.function}}"
+      },
+      "function.macro": {
+        "color": "{{syntax.function}}"
+      },
+      "function.builtin": {
+        "color": "{{syntax.function}}"
+      },
+      "function.decorator": {
+        "color": "{{syntax.function}}"
+      },
+      "constructor": {
+        "color": "{{syntax.function}}"
+      },
+      "method": {
+        "color": "{{syntax.function}}"
+      },
+      "title": {
+        "color": "{{syntax.function}}"
+      },
+      "type": {
+        "color": "{{syntax.type}}"
+      },
+      "type.builtin": {
+        "color": "{{syntax.type}}"
+      },
+      "type.class": {
+        "color": "{{syntax.type}}"
+      },
+      "type.definition": {
+        "color": "{{syntax.type}}"
+      },
+      "type.enum": {
+        "color": "{{syntax.type}}"
+      },
+      "type.interface": {
+        "color": "{{syntax.type}}"
+      },
+      "type.struct": {
+        "color": "{{syntax.type}}"
+      },
+      "enum": {
+        "color": "{{syntax.type}}"
+      },
+      "namespace": {
+        "color": "{{syntax.type}}"
+      },
+      "module": {
+        "color": "{{syntax.type}}"
+      },
+      "tag": {
+        "color": "{{syntax.type}}"
+      },
+      "tag.doctype": {
+        "color": "{{syntax.type}}"
+      },
+      "string.regex": {
+        "color": "{{syntax.type}}"
+      },
+      "string": {
+        "color": "{{syntax.string}}"
+      },
+      "string.special": {
+        "color": "{{syntax.string}}"
+      },
+      "string.special.symbol": {
+        "color": "{{syntax.string}}"
+      },
+      "text.literal": {
+        "color": "{{syntax.string}}"
+      },
+      "character": {
+        "color": "{{syntax.string}}"
+      },
+      "link_text": {
+        "color": "{{status.info}}"
+      },
+      "link_uri": {
+        "color": "{{status.info}}"
+      },
+      "invalid": {
+        "color": "{{status.error}}"
+      },
+      "error": {
+        "color": "{{status.error}}"
+      },
+      "emphasis": {
+        "color": "{{text.subtle}}"
+      },
+      "emphasis.strong": {
+        "font_weight": 700
+      },
+      "enumMember": {
+        "color": "{{syntax.constant}}"
+      },
+      "keyword.control.return": {
+        "color": "{{syntax.keyword}}"
+      },
+      "keyword.control.import": {
+        "color": "{{syntax.keyword}}"
+      },
+      "keyword.control.repeat": {
+        "color": "{{syntax.keyword}}"
+      },
+      "property.definition": {
+        "color": "{{syntax.property}}"
+      },
+      "type.parameter": {
+        "color": "{{syntax.type}}"
+      },
+      "function.definition": {
+        "color": "{{syntax.function}}"
+      }
+    }
+  }
+}

@@ -1,0 +1,610 @@
+{
+  "name": "{{name}}",
+  "type": "{{appearance}}",
+  "semanticHighlighting": true,
+  "colors": {
+    "editor.background": "{{background.base}}",
+    "editorGutter.background": "{{background.base}}",
+    "tab.activeBackground": "{{background.base}}",
+    "terminal.background": "{{background.base}}",
+    "editorCursor.background": "{{background.base}}",
+    "terminalCursor.background": "{{background.base}}",
+    "foreground": "{{text.primary}}",
+    "editor.foreground": "{{text.primary}}",
+    "editorLineNumber.activeForeground": "{{text.subtle}}",
+    "editorSuggestWidget.foreground": "{{text.primary}}",
+    "editorWidget.foreground": "{{text.primary}}",
+    "input.foreground": "{{text.primary}}",
+    "dropdown.foreground": "{{text.primary}}",
+    "terminal.foreground": "{{text.primary}}",
+    "titleBar.activeForeground": "{{text.primary}}",
+    "menu.foreground": "{{text.primary}}",
+    "list.activeSelectionForeground": "{{text.primary}}",
+    "list.inactiveSelectionForeground": "{{text.primary}}",
+    "list.focusForeground": "{{text.primary}}",
+    "tab.activeForeground": "{{text.primary}}",
+    "sideBar.foreground": "{{text.primary}}",
+    "sideBarTitle.foreground": "{{text.primary}}",
+    "sideBarSectionHeader.foreground": "{{text.subtle}}",
+    "activityBar.foreground": "{{text.primary}}",
+    "button.secondaryForeground": "{{text.primary}}",
+    "statusBar.foreground": "{{text.primary}}",
+    "statusBar.noFolderForeground": "{{text.primary}}",
+    "statusBar.debuggingForeground": "{{identity.onRibbon}}",
+    "editorHoverWidget.foreground": "{{text.primary}}",
+    "panelTitle.activeForeground": "{{text.primary}}",
+    "quickInput.foreground": "{{text.primary}}",
+    "notifications.foreground": "{{text.primary}}",
+    "activityBar.background": "{{background.surface}}",
+    "titleBar.activeBackground": "{{background.surface}}",
+    "titleBar.inactiveBackground": "{{background.surface}}",
+    "sideBar.background": "{{background.surface}}",
+    "sideBarSectionHeader.background": "{{background.surface}}",
+    "statusBar.background": "{{background.surface}}",
+    "statusBar.noFolderBackground": "{{background.surface}}",
+    "editorGroupHeader.tabsBackground": "{{background.surface}}",
+    "tab.inactiveBackground": "{{background.surface}}",
+    "panel.background": "{{background.surface}}",
+    "editor.lineHighlightBackground": "{{background.line}}",
+    "editor.lineHighlightBorder": "{{background.line}}",
+    "editorWidget.background": "{{background.overlay}}",
+    "editorSuggestWidget.background": "{{background.overlay}}",
+    "editorHoverWidget.background": "{{background.overlay}}",
+    "notifications.background": "{{background.overlay}}",
+    "input.background": "{{background.overlay}}",
+    "dropdown.background": "{{background.overlay}}",
+    "menu.background": "{{background.overlay}}",
+    "quickInput.background": "{{background.overlay}}",
+    "peekViewResult.background": "{{background.overlay}}",
+    "editor.selectionBackground": "{{interaction.selection}}",
+    "terminal.selectionBackground": "{{interaction.selection}}",
+    "list.activeSelectionBackground": "{{interaction.selection}}",
+    "list.focusBackground": "{{interaction.selection}}",
+    "editorSuggestWidget.selectedBackground": "{{interaction.selection}}",
+    "menu.selectionBackground": "{{interaction.selection}}",
+    "inputOption.activeBackground": "{{interaction.selection}}",
+    "quickInputList.focusBackground": "{{interaction.selection}}",
+    "editor.inactiveSelectionBackground": "{{interaction.hover}}",
+    "list.hoverBackground": "{{interaction.hover}}",
+    "list.inactiveSelectionBackground": "{{interaction.selection}}",
+    "tab.hoverBackground": "{{interaction.hover}}",
+    "toolbar.hoverBackground": "{{interaction.hover}}",
+    "statusBarItem.hoverBackground": "{{interaction.hover}}",
+    "button.secondaryBackground": "{{interaction.hover}}",
+    "peekViewEditor.background": "{{interaction.hover}}",
+    "editorGroup.border": "{{background.border}}",
+    "editorGroupHeader.tabsBorder": "{{background.border}}",
+    "tab.border": "{{background.border}}",
+    "sideBar.border": "{{background.border}}",
+    "panel.border": "{{background.border}}",
+    "titleBar.border": "{{background.border}}",
+    "statusBar.border": "{{background.border}}",
+    "activityBar.border": "{{background.border}}",
+    "editorWidget.border": "{{background.border}}",
+    "editorHoverWidget.border": "{{background.border}}",
+    "editorSuggestWidget.border": "{{background.border}}",
+    "editorIndentGuide.background1": "{{background.border}}",
+    "menu.border": "{{background.border}}",
+    "editorWhitespace.foreground": "{{background.border}}",
+    "editorRuler.foreground": "{{background.border}}",
+    "editorIndentGuide.activeBackground1": "{{text.muted}}",
+    "editorBracketMatch.border": "{{text.muted}}",
+    "input.border": "{{background.border}}",
+    "dropdown.border": "{{background.border}}",
+    "editorOverviewRuler.border": "{{background.border}}",
+    "descriptionForeground": "{{text.subtle}}",
+    "activityBar.inactiveForeground": "{{syntax.comment}}",
+    "disabledForeground": "{{text.muted}}",
+    "editorLineNumber.foreground": "{{syntax.comment}}",
+    "tab.inactiveForeground": "{{text.subtle}}",
+    "panelTitle.inactiveForeground": "{{syntax.comment}}",
+    "input.placeholderForeground": "{{syntax.comment}}",
+    "titleBar.inactiveForeground": "{{syntax.comment}}",
+    "gitDecoration.ignoredResourceForeground": "{{syntax.comment}}",
+    "icon.foreground": "{{syntax.comment}}",
+    "breadcrumb.foreground": "{{text.subtle}}",
+    "editorCodeLens.foreground": "{{syntax.comment}}",
+    "terminal.ansiBrightBlack": "{{ansi.brightBlack}}",
+    "editorCursor.foreground": "{{interaction.cursor}}",
+    "terminalCursor.foreground": "{{interaction.cursor}}",
+    "activityBar.activeBorder": "{{interaction.focus}}",
+    "activityBarBadge.background": "{{identity.ribbon}}",
+    "badge.background": "{{identity.accent}}",
+    "focusBorder": "{{interaction.focus}}",
+    "tab.activeBorderTop": "{{interaction.focus}}",
+    "panelTitle.activeBorder": "{{interaction.focus}}",
+    "progressBar.background": "{{identity.accent}}",
+    "button.background": "{{identity.accent}}",
+    "statusBarItem.remoteBackground": "{{identity.accent}}",
+    "inputOption.activeBorder": "{{interaction.focus}}",
+    "menu.selectionBorder": "{{interaction.focus}}",
+    "list.highlightForeground": "{{identity.accent}}",
+    "editorBracketHighlight.foreground1": "{{identity.accent}}",
+    "button.foreground": "{{interaction.onAccent}}",
+    "badge.foreground": "{{interaction.onAccent}}",
+    "activityBarBadge.foreground": "{{identity.onRibbon}}",
+    "statusBarItem.remoteForeground": "{{interaction.onAccent}}",
+    "diffEditor.insertedLineBackground": "{{git.addedBg|alpha:91}}",
+    "editorGutter.addedSecondaryBackground": "{{status.success|alpha:15}}",
+    "diffEditor.removedLineBackground": "{{git.deletedBg|alpha:91}}",
+    "diffEditor.insertedTextBackground": "{{git.addedBg|alpha:91}}",
+    "diffEditor.removedTextBackground": "{{git.deletedBg|alpha:91}}",
+    "editor.selectionHighlightBackground": "{{interaction.selection|alpha:72}}",
+    "editor.wordHighlightStrongBackground": "{{interaction.selection|alpha:72}}",
+    "editor.findMatchHighlightBackground": "{{interaction.match|alpha:36}}",
+    "editorBracketMatch.background": "{{interaction.selection|alpha:72}}",
+    "editor.wordHighlightBackground": "{{interaction.selection|alpha:72}}",
+    "editor.hoverHighlightBackground": "{{interaction.selection|alpha:72}}",
+    "editor.findMatchBackground": "{{interaction.match}}",
+    "scrollbarSlider.background": "{{syntax.comment|alpha:33}}",
+    "scrollbarSlider.hoverBackground": "{{syntax.comment|alpha:50}}",
+    "scrollbarSlider.activeBackground": "{{syntax.comment|alpha:65}}",
+    "errorForeground": "{{status.error}}",
+    "editorError.foreground": "{{status.error}}",
+    "gitDecoration.deletedResourceForeground": "{{git.deleted}}",
+    "editorGutter.deletedBackground": "{{git.deleted}}",
+    "editorBracketHighlight.unexpectedBracket.foreground": "{{status.error}}",
+    "terminal.ansiRed": "{{ansi.red}}",
+    "gitDecoration.addedResourceForeground": "{{git.added}}",
+    "gitDecoration.untrackedResourceForeground": "{{git.added}}",
+    "editorGutter.addedBackground": "{{git.added}}",
+    "editorWarning.foreground": "{{status.warning}}",
+    "gitDecoration.conflictingResourceForeground": "{{status.warning}}",
+    "editorInfo.foreground": "{{status.info}}",
+    "textLink.foreground": "{{status.success}}",
+    "textLink.activeForeground": "{{identity.accent}}",
+    "gitDecoration.modifiedResourceForeground": "{{git.modified}}",
+    "editorGutter.modifiedBackground": "{{git.modified}}",
+    "editorBracketHighlight.foreground2": "{{syntax.parameter}}",
+    "textPreformat.foreground": "{{syntax.parameter}}",
+    "editorBracketHighlight.foreground3": "{{syntax.type}}",
+    "editorBracketHighlight.foreground4": "{{syntax.string}}",
+    "editorBracketHighlight.foreground5": "{{syntax.number}}",
+    "editorBracketHighlight.foreground6": "{{syntax.function}}",
+    "terminal.ansiBlack": "{{ansi.black}}",
+    "terminal.ansiGreen": "{{ansi.green}}",
+    "terminal.ansiYellow": "{{ansi.yellow}}",
+    "terminal.ansiBlue": "{{ansi.blue}}",
+    "terminal.ansiMagenta": "{{ansi.magenta}}",
+    "terminal.ansiCyan": "{{ansi.cyan}}",
+    "terminal.ansiWhite": "{{ansi.white}}",
+    "terminal.ansiBrightRed": "{{ansi.brightRed}}",
+    "terminal.ansiBrightGreen": "{{ansi.brightGreen}}",
+    "terminal.ansiBrightYellow": "{{ansi.brightYellow}}",
+    "terminal.ansiBrightBlue": "{{ansi.brightBlue}}",
+    "terminal.ansiBrightMagenta": "{{ansi.brightMagenta}}",
+    "terminal.ansiBrightCyan": "{{ansi.brightCyan}}",
+    "terminal.ansiBrightWhite": "{{ansi.brightWhite}}",
+    "button.hoverBackground": "{{identity.bamboo}}",
+    "button.secondaryHoverBackground": "{{interaction.selection}}",
+    "statusBar.debuggingBackground": "{{identity.ribbon}}",
+    "editorGroup.emptyBackground": "{{background.base}}",
+    "menu.selectionForeground": "{{text.primary}}",
+    "quickInputList.focusForeground": "{{text.primary}}",
+    "list.hoverForeground": "{{text.primary}}",
+    "terminal.findMatchBackground": "{{interaction.match|alpha:28}}",
+    "editor.findMatchBorder": "{{interaction.focus}}",
+    "quickInputList.focusIconForeground": "{{text.subtle}}",
+    "editorSuggestWidget.selectedForeground": "{{text.primary}}",
+    "terminal.selectionForeground": "{{text.primary}}",
+    "editorInlayHint.foreground": "{{text.primary}}",
+    "commandCenter.foreground": "{{text.primary}}",
+    "activityBarTop.foreground": "{{text.primary}}",
+    "statusBarItem.hoverForeground": "{{text.primary}}",
+    "editorStickyScroll.background": "{{background.base}}",
+    "notebook.editorBackground": "{{background.base}}",
+    "sideBarStickyScroll.background": "{{background.surface}}",
+    "editorPane.background": "{{background.surface}}",
+    "editorInlayHint.background": "{{background.surface}}",
+    "activityBarTop.background": "{{background.surface}}",
+    "breadcrumb.background": "{{background.surface}}",
+    "editorStickyScrollHover.background": "{{background.surface}}",
+    "notificationCenterHeader.background": "{{background.overlay}}",
+    "quickInputTitle.background": "{{background.overlay}}",
+    "peekViewTitle.background": "{{background.overlay}}",
+    "sideBarSectionHeader.border": "{{background.border}}",
+    "editorStickyScroll.border": "{{background.border}}",
+    "commandCenter.border": "{{background.border}}",
+    "notifications.border": "{{background.border}}",
+    "panelSection.border": "{{background.border}}",
+    "list.activeSelectionIconForeground": "{{identity.accent}}",
+    "editor.findMatchHighlightBorder": "{{identity.sunlight}}",
+    "terminal.findMatchBorder": "{{identity.sunlight}}",
+    "list.focusOutline": "{{interaction.focus}}",
+    "editorSuggestWidget.focusHighlightForeground": "{{interaction.focus}}",
+    "editor.findMatchForeground": "{{interaction.onMatch}}",
+    "terminal.findMatchHighlightBackground": "{{interaction.match|alpha:15}}",
+    "gitDecoration.stageModifiedResourceForeground": "{{git.modified}}",
+    "gitDecoration.stageDeletedResourceForeground": "{{git.deleted}}",
+    "diffEditorGutter.insertedLineBackground": "{{git.addedBg|alpha:91}}",
+    "diffEditorGutter.removedLineBackground": "{{git.deletedBg|alpha:91}}",
+    "peekViewResult.selectionBackground": "{{git.modifiedBg}}",
+    "notificationsErrorIcon.foreground": "{{status.error}}",
+    "list.errorForeground": "{{status.error}}",
+    "problemsErrorIcon.foreground": "{{status.error}}",
+    "notificationsWarningIcon.foreground": "{{status.warning}}",
+    "list.warningForeground": "{{status.warning}}",
+    "problemsWarningIcon.foreground": "{{status.warning}}",
+    "notificationsInfoIcon.foreground": "{{status.info}}",
+    "problemsInfoIcon.foreground": "{{status.info}}",
+    "testing.iconPassed": "{{status.success}}",
+    "editorHint.foreground": "{{text.muted}}",
+    "editorGhostText.foreground": "{{text.muted}}"
+  },
+  "semanticTokenColors": {
+    "keyword": "{{syntax.keyword}}",
+    "modifier": "{{syntax.keyword}}",
+    "decorator": "{{syntax.keyword}}",
+    "number": "{{syntax.number}}",
+    "enumMember": "{{syntax.constant}}",
+    "string": "{{syntax.string}}",
+    "function": "{{syntax.function}}",
+    "method": "{{syntax.function}}",
+    "parameter": "{{syntax.parameter}}",
+    "property": "{{syntax.property}}",
+    "variable": "{{syntax.variable}}",
+    "operator": "{{syntax.operator}}",
+    "type": "{{syntax.type}}",
+    "class": "{{syntax.type}}",
+    "enum": "{{syntax.type}}",
+    "interface": "{{syntax.type}}",
+    "typeParameter": "{{syntax.type}}",
+    "namespace": "{{syntax.type}}",
+    "struct": "{{syntax.type}}",
+    "regexp": "{{syntax.type}}",
+    "comment": "{{syntax.comment}}",
+    "variable.readonly": "{{syntax.constant}}",
+    "property.readonly": "{{syntax.constant}}",
+    "variable.readonly.defaultLibrary": "{{syntax.constant}}",
+    "macro": "{{syntax.function}}",
+    "event": "{{syntax.property}}"
+  },
+  "tokenColors": [
+    {
+      "name": "Plain text",
+      "scope": [
+        "variable",
+        "variable.other.readwrite",
+        "variable.other.object"
+      ],
+      "settings": {
+        "foreground": "{{syntax.variable}}"
+      }
+    },
+    {
+      "name": "Comments",
+      "scope": [
+        "comment",
+        "punctuation.definition.comment"
+      ],
+      "settings": {
+        "foreground": "{{syntax.comment}}",
+        "fontStyle": ""
+      }
+    },
+    {
+      "name": "Keywords",
+      "scope": [
+        "keyword",
+        "storage",
+        "storage.type",
+        "storage.modifier",
+        "keyword.control",
+        "keyword.operator.word",
+        "variable.language",
+        "support.type.primitive"
+      ],
+      "settings": {
+        "foreground": "{{syntax.keyword}}"
+      }
+    },
+    {
+      "name": "Punctuation",
+      "scope": [
+        "punctuation",
+        "punctuation.separator",
+        "punctuation.terminator",
+        "meta.brace",
+        "meta.delimiter"
+      ],
+      "settings": {
+        "foreground": "{{text.primary}}"
+      }
+    },
+    {
+      "name": "Strings",
+      "scope": [
+        "string",
+        "string.quoted",
+        "string.template",
+        "markup.inline.raw",
+        "markup.inserted",
+        "punctuation.definition.string"
+      ],
+      "settings": {
+        "foreground": "{{syntax.string}}"
+      }
+    },
+    {
+      "name": "Escapes",
+      "scope": [
+        "constant.character.escape",
+        "punctuation.definition.template-expression"
+      ],
+      "settings": {
+        "foreground": "{{syntax.keyword}}"
+      }
+    },
+    {
+      "name": "Numbers and literals",
+      "scope": [
+        "constant.numeric",
+        "constant.numeric.integer",
+        "constant.numeric.float"
+      ],
+      "settings": {
+        "foreground": "{{syntax.number}}"
+      }
+    },
+    {
+      "name": "Functions",
+      "scope": [
+        "entity.name.function",
+        "entity.name.function.method",
+        "support.function",
+        "variable.function",
+        "entity.name.section"
+      ],
+      "settings": {
+        "foreground": "{{syntax.function}}"
+      }
+    },
+    {
+      "name": "Parameters",
+      "scope": [
+        "variable.parameter",
+        "variable.parameter.function",
+        "entity.other.attribute-name"
+      ],
+      "settings": {
+        "foreground": "{{syntax.parameter}}"
+      }
+    },
+    {
+      "name": "Types",
+      "scope": [
+        "entity.name.type",
+        "entity.name.class",
+        "entity.name.namespace",
+        "entity.other.inherited-class",
+        "support.class",
+        "support.type",
+        "entity.name.tag",
+        "support.type.builtin"
+      ],
+      "settings": {
+        "foreground": "{{syntax.type}}"
+      }
+    },
+    {
+      "name": "JSON keys",
+      "scope": [
+        "support.type.property-name.json",
+        "string.json.key",
+        "string.quoted.double.json.key"
+      ],
+      "settings": {
+        "foreground": "{{syntax.property}}"
+      }
+    },
+    {
+      "name": "Regular expressions",
+      "scope": [
+        "string.regexp",
+        "constant.other.character-class.regexp"
+      ],
+      "settings": {
+        "foreground": "{{syntax.type}}"
+      }
+    },
+    {
+      "name": "Decorators",
+      "scope": [
+        "entity.name.function.decorator",
+        "meta.decorator"
+      ],
+      "settings": {
+        "foreground": "{{syntax.number}}"
+      }
+    },
+    {
+      "name": "Markdown title",
+      "scope": [
+        "markup.heading",
+        "entity.name.section.markdown"
+      ],
+      "settings": {
+        "foreground": "{{syntax.keyword}}",
+        "fontStyle": "bold"
+      }
+    },
+    {
+      "name": "Bold",
+      "scope": [
+        "markup.bold"
+      ],
+      "settings": {
+        "foreground": "{{text.primary}}",
+        "fontStyle": "bold"
+      }
+    },
+    {
+      "name": "Italic",
+      "scope": [
+        "markup.italic"
+      ],
+      "settings": {
+        "foreground": "{{text.primary}}",
+        "fontStyle": ""
+      }
+    },
+    {
+      "name": "Links",
+      "scope": [
+        "markup.underline.link"
+      ],
+      "settings": {
+        "foreground": "{{status.info}}",
+        "fontStyle": "underline"
+      }
+    },
+    {
+      "name": "Inserted",
+      "scope": [
+        "markup.inserted.diff",
+        "markup.inserted.git_gutter"
+      ],
+      "settings": {
+        "foreground": "{{git.added}}"
+      }
+    },
+    {
+      "name": "Deleted",
+      "scope": [
+        "markup.deleted"
+      ],
+      "settings": {
+        "foreground": "{{git.deleted}}"
+      }
+    },
+    {
+      "name": "Changed",
+      "scope": [
+        "markup.changed"
+      ],
+      "settings": {
+        "foreground": "{{git.modified}}"
+      }
+    },
+    {
+      "name": "Invalid",
+      "scope": [
+        "invalid.illegal",
+        "invalid.deprecated"
+      ],
+      "settings": {
+        "foreground": "{{status.error}}",
+        "fontStyle": "underline"
+      }
+    },
+    {
+      "name": "Read-only variables",
+      "scope": [
+        "variable.other.constant",
+        "support.constant",
+        "constant.language",
+        "constant.other",
+        "variable.other.enummember"
+      ],
+      "settings": {
+        "foreground": "{{syntax.constant}}"
+      }
+    },
+    {
+      "name": "Object properties",
+      "scope": [
+        "variable.other.property",
+        "variable.other.object.property",
+        "meta.object-literal.key"
+      ],
+      "settings": {
+        "foreground": "{{syntax.property}}"
+      }
+    },
+    {
+      "name": "Operators",
+      "scope": [
+        "keyword.operator",
+        "keyword.operator.assignment",
+        "keyword.operator.arithmetic"
+      ],
+      "settings": {
+        "foreground": "{{syntax.operator}}"
+      }
+    },
+    {
+      "name": "Control words",
+      "scope": [
+        "keyword.operator.word",
+        "keyword.operator.new",
+        "keyword.operator.expression",
+        "keyword.operator.typeof",
+        "keyword.operator.logical.python"
+      ],
+      "settings": {
+        "foreground": "{{syntax.keyword}}"
+      }
+    },
+    {
+      "name": "CSS selectors",
+      "scope": [
+        "entity.other.attribute-name.class.css",
+        "entity.other.attribute-name.id.css"
+      ],
+      "settings": {
+        "foreground": "{{syntax.type}}"
+      }
+    },
+    {
+      "name": "CSS properties",
+      "scope": [
+        "support.type.property-name.css",
+        "support.type.property-name.scss"
+      ],
+      "settings": {
+        "foreground": "{{syntax.property}}"
+      }
+    },
+    {
+      "name": "Swift arguments",
+      "scope": [
+        "variable.parameter.function.swift",
+        "variable.parameter.external.swift"
+      ],
+      "settings": {
+        "foreground": "{{syntax.parameter}}"
+      }
+    },
+    {
+      "name": "Built-in types",
+      "scope": [
+        "support.type.primitive",
+        "support.type.builtin"
+      ],
+      "settings": {
+        "foreground": "{{syntax.type}}"
+      }
+    },
+    {
+      "name": "YAML keys",
+      "scope": [
+        "entity.name.tag.yaml",
+        "meta.mapping.key.yaml string.unquoted.plain.yaml"
+      ],
+      "settings": {
+        "foreground": "{{syntax.property}}"
+      }
+    },
+    {
+      "name": "TypeScript properties",
+      "scope": [
+        "variable.other.property.ts",
+        "variable.other.property.tsx",
+        "variable.other.constant.property"
+      ],
+      "settings": {
+        "foreground": "{{syntax.property}}"
+      }
+    }
+  ]
+}
