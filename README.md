@@ -1,4 +1,4 @@
-# Silkleaf
+# <img src="assets/icon.png" width="40" height="40" align="center" alt=""> Silkleaf
 
 A bamboo grove at three times of day. One color family for VS Code, Zed and iTerm2 on macOS.
 
