@@ -1,4 +1,4 @@
-# <img src="assets/icon.png" width="40" height="40" align="center" alt=""> Silkleaf
+# <picture><source media="(prefers-color-scheme: dark)" srcset="assets/wordmark-dark.svg"><img src="assets/wordmark.svg" width="218" alt="Silkleaf"></picture>
 
 A bamboo grove at three times of day. One color family for VS Code, Zed and iTerm2 on macOS.
 
