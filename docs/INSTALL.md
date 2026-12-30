@@ -13,7 +13,7 @@ Note your current theme or preset before switching. Keep a backup of any same-na
 ## VS Code
 
 1. Open the Command Palette with **⇧⌘P**. Run **Extensions: Install from VSIX…**.
-2. Pick the `.vsix` inside **VS Code**. This is a local build with the publisher ID `silkleaf-local`.
+2. Pick the `.vsix` inside **VS Code**. The extension ID is `trucht.silkleaf`. If you previously installed the local test build `silkleaf-local.silkleaf`, uninstall it first to avoid duplicate entries.
 3. Press **⌘K**, then **⌘T** and search for **Silkleaf**. Select Glow, Blush or Hush.
 
 All three themes are in one extension for VS Code 1.90 or later. It contains static color data and artwork only. For a clean comparison, check for overrides under `workbench.colorCustomizations`, `editor.tokenColorCustomizations` and `editor.semanticTokenColorCustomizations`. Each language service supplies its own semantic tokens.

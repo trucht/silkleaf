@@ -24,7 +24,7 @@ The [Mac bundle](https://github.com/trucht/silkleaf/releases/download/v0.9.0/Sil
 
 Download [the offline preview](https://github.com/trucht/silkleaf/releases/download/v0.9.0/Silkleaf-Preview.html) and open it in a browser to compare 58 roles per theme, search by name and copy HEX values. The illustrated scenes appear in the preview only.
 
-This is the **0.9.0 beta**. The VSIX uses the local publisher ID `silkleaf-local` and is distributed here for manual installation. If something looks off, [open an issue](https://github.com/trucht/silkleaf/issues) with the app version, language, variant and a small sample. Remove any private information from screenshots.
+This is the **0.9.0 beta**. The VS Code extension ID is `trucht.silkleaf`. If you tried the development build, remove `silkleaf-local.silkleaf` before installing this version. If something looks off, [open an issue](https://github.com/trucht/silkleaf/issues) with the app version, language, variant and a small sample. Remove any private information from screenshots.
 
 ## Build with Sprout
 

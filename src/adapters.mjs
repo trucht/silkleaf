@@ -20,13 +20,24 @@ function vsix(extension,entries){
     <DisplayName>Silkleaf</DisplayName>
     <Description xml:space="preserve">${xml(extension.description)}</Description>
     <Categories>Themes</Categories>
-    <Tags>theme,color-theme,bamboo,silkleaf</Tags>
+    <Tags>silkleaf,bamboo,theme,light,dark,color-theme,__web_extension</Tags>
+    <GalleryFlags>Public</GalleryFlags>
     <Properties>
       <Property Id="Microsoft.VisualStudio.Code.Engine" Value="${xml(config.vscode)}" />
-      <Property Id="Microsoft.VisualStudio.Code.ExtensionKind" Value="ui,workspace" />
+      <Property Id="Microsoft.VisualStudio.Code.ExtensionKind" Value="ui,workspace,web" />
       <Property Id="Microsoft.VisualStudio.Code.ExtensionDependencies" Value="" />
       <Property Id="Microsoft.VisualStudio.Code.ExtensionPack" Value="" />
       <Property Id="Microsoft.VisualStudio.Code.LocalizedLanguages" Value="" />
+      <Property Id="Microsoft.VisualStudio.Services.Links.Source" Value="${xml(extension.repository.url)}"/>
+      <Property Id="Microsoft.VisualStudio.Services.Links.Getstarted" Value="${xml(extension.repository.url)}"/>
+      <Property Id="Microsoft.VisualStudio.Services.Links.Learn" Value="${xml(extension.homepage)}"/>
+      <Property Id="Microsoft.VisualStudio.Services.Links.Support" Value="${xml(extension.bugs.url)}"/>
+      <Property Id="Microsoft.VisualStudio.Services.Links.GitHub" Value="${xml(extension.repository.url)}"/>
+      <Property Id="Microsoft.VisualStudio.Services.Branding.Color" Value="${extension.galleryBanner.color}"/>
+      <Property Id="Microsoft.VisualStudio.Services.Branding.Theme" Value="dark"/>
+      <Property Id="Microsoft.VisualStudio.Code.EnabledApiProposals" Value=""/>
+      <Property Id="Microsoft.VisualStudio.Services.GitHubFlavoredMarkdown" Value="true"/>
+      <Property Id="Microsoft.VisualStudio.Services.Content.Pricing" Value="Free"/>
     </Properties>
     <Icon>extension/icon.png</Icon>
   </Metadata>
@@ -124,7 +135,11 @@ export function compile(port,modes){
     const extension={name:config.extension,displayName:'Silkleaf',version:pkg.version,publisher:config.publisher,
       description:'A bamboo grove from morning to moonlight. Includes Glow, Blush and Hush.',
       engines:{vscode:config.vscode},categories:['Themes'],keywords:['silkleaf','bamboo','theme','light','dark'],
-      icon:'icon.png',contributes:{themes}}
+      repository:{type:'git',url:'https://github.com/trucht/silkleaf.git'},
+      homepage:'https://github.com/trucht/silkleaf#readme',
+      bugs:{url:'https://github.com/trucht/silkleaf/issues'},
+      galleryBanner:{color:modes.find(v=>v.id==='hush').colors['background.base'],theme:'dark'},
+      files:['themes/*.json','icon.png','README.md'],icon:'icon.png',contributes:{themes}}
     output.set('package.json',json(extension))
     output.set('README.md',text('ports/vscode/README.md'))
     output.set('icon.png',read('assets/icon.png'))
