@@ -1,4 +1,4 @@
-# <picture><source media="(prefers-color-scheme: dark)" srcset="assets/wordmark-dark.svg"><img src="assets/wordmark.svg" width="218" alt="Silkleaf"></picture>
+# <img src="assets/silkleaf-title.svg" width="218" alt="Silkleaf">
 
 A bamboo grove at three times of day. One color family for VS Code, Zed and iTerm2 on macOS.
 
