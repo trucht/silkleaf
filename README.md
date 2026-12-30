@@ -19,7 +19,7 @@ The [Mac bundle](https://github.com/trucht/silkleaf/releases/download/v0.9.0/Sil
 | App | How to install |
 | --- | --- |
 | VS Code | Download the [VSIX](https://github.com/trucht/silkleaf/releases/download/v0.9.0/silkleaf-0.9.0.vsix) and run **Extensions: Install from VSIX…**. Press **⌘K**, then **⌘T** and search for **Silkleaf**. |
-| Zed | Copy [silkleaf.json](https://github.com/trucht/silkleaf/releases/download/v0.9.0/silkleaf.json) to `~/.config/zed/themes/`, restart Zed and open the theme selector. |
+| Zed | Download the [Zed extension](https://github.com/trucht/silkleaf/releases/download/zed-v0.9.0/Silkleaf-Zed-0.9.0.zip), unzip it and select the `silkleaf-theme` folder in **Install Dev Extension**. [Other install options](docs/INSTALL.md#zed) |
 | iTerm2 | Import the three `.itermcolors` files from the Mac bundle under **Settings → Profiles → Colors → Color Presets**. Choose a preset for your profile. |
 
 Download [the offline preview](https://github.com/trucht/silkleaf/releases/download/v0.9.0/Silkleaf-Preview.html) and open it in a browser to compare 58 roles per theme, search by name and copy HEX values. The illustrated scenes appear in the preview only.
@@ -71,6 +71,12 @@ The main tasks are available as `npm run build`, `npm run check` and `npm run pa
 | `palette/` | English design tokens, resolved roles, legacy palette, CSS variables and a contrast report |
 
 To style a web preview, include `dist/palette/silkleaf.css`, add `data-silkleaf="hush"` to a parent element and reference `var(--silkleaf-background-base)` or `var(--silkleaf-syntax-keyword)`.
+
+## Zed extension
+
+The [Zed package](packages/zed) contains the manifest, the theme family and its MIT license. Only this directory is covered by [that license](packages/zed/LICENSE). Sprout, the artwork and the other ports are outside its scope.
+
+After editing the Zed template, version or shared colors, run `npm run sync:zed` and commit the resulting changes in `packages/zed/`. Run `npm test` to verify the checked-in theme matches Sprout. Run `npm run pack:zed` to create the standalone extension archive.
 
 ## Color contract
 

@@ -10,6 +10,8 @@
     "build": "node bin/sprout.mjs build",
     "check": "node bin/sprout.mjs check",
     "test": "node --test test/*.test.mjs",
+    "sync:zed": "node bin/zed.mjs sync",
+    "pack:zed": "node bin/zed.mjs pack",
     "pack:mac": "node bin/sprout.mjs pack"
   },
   "silkleaf": {
