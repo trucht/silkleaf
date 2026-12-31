@@ -114,15 +114,26 @@ export function compile(port,modes){
   ensure(tpl.includes('{{'),'Expected template variables in '+port)
   ensure(!/#[0-9a-f]{6}(?:[0-9a-f]{2})?\b/i.test(tpl),'Replace literal colors with token names in '+port)
   const output=new Map(), zed=[], themes=[]
+  const zedTokens=port==='zed'?JSON.parse(text('ports/zed/tokens.json')):null
   for(const v of modes){
-    const body=render(tpl,v)
+    let mode=v
+    if(zedTokens){
+      // Keep the original UI accent when Zed overrides the syntax tint.
+      const colors={...v.colors,'zed.constantAccent':v.colors['syntax.constant']}
+      for(const [key,color] of Object.entries(zedTokens[v.id])){
+        ensure((key.startsWith('zed.')||key==='syntax.constant') && isHex(color),'Invalid Zed token: '+key)
+        colors[key]=color
+      }
+      mode={...v,colors}
+    }
+    const body=render(tpl,mode)
     if(!primary.includes(port)){
       if(files[0].endsWith('.json'))JSON.parse(body)
       output.set('silkleaf-'+v.id+files[0].slice(5),body)
       continue
     }
     const obj=JSON.parse(body)
-    validate(port,v,obj)
+    validate(port,mode,obj)
     if(port==='vscode'){
       const file='themes/silkleaf-'+v.id+'.json'
       themes.push({label:v.name,uiTheme:v.appearance==='light'?'vs':'vs-dark',path:'./'+file})

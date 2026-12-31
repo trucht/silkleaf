@@ -16,12 +16,12 @@
     "terminal.foreground": "{{text.primary}}",
     "terminal.bright_foreground": "{{text.primary}}",
     "surface.background": "{{background.surface}}",
-    "panel.background": "{{background.surface}}",
-    "status_bar.background": "{{background.surface}}",
-    "tab_bar.background": "{{background.surface}}",
-    "tab.inactive_background": "{{background.surface}}",
-    "title_bar.background": "{{background.surface}}",
-    "title_bar.inactive_background": "{{background.surface}}",
+    "panel.background": "{{zed.panel}}",
+    "status_bar.background": "{{zed.panel}}",
+    "tab_bar.background": "{{zed.panel}}",
+    "tab.inactive_background": "{{zed.panel}}",
+    "title_bar.background": "{{zed.panel}}",
+    "title_bar.inactive_background": "{{zed.panel}}",
     "elevated_surface.background": "{{background.overlay}}",
     "element.background": "{{background.overlay}}",
     "editor.subheader.background": "{{background.overlay}}",
@@ -56,14 +56,14 @@
     "pane.focused_border": "{{interaction.focus}}",
     "panel.focused_border": "{{interaction.focus}}",
     "link_text.hover": "{{identity.accent}}",
-    "element.selected": "{{interaction.selection}}",
+    "element.selected": "{{zed.selected}}",
     "element.active": "{{interaction.selection}}",
-    "ghost_element.selected": "{{interaction.selection}}",
+    "ghost_element.selected": "{{zed.selected}}",
     "ghost_element.active": "{{interaction.selection}}",
     "element.hover": "{{interaction.hover}}",
     "ghost_element.hover": "{{interaction.hover}}",
     "editor.highlighted_line.background": "{{interaction.hover}}",
-    "editor.active_line.background": "{{background.line}}",
+    "editor.active_line.background": "{{zed.activeLine}}",
     "border.transparent": "{{background.base|alpha:0}}",
     "ghost_element.background": "{{background.base|alpha:0}}",
     "scrollbar.track.background": "{{background.base|alpha:0}}",
@@ -136,7 +136,7 @@
       "{{identity.accent}}",
       "{{identity.bamboo}}",
       "{{identity.sunlight}}",
-      "{{syntax.constant}}",
+      "{{zed.constantAccent}}",
       "{{status.info}}",
       "{{syntax.type}}"
     ],
@@ -418,6 +418,12 @@
       },
       "function.definition": {
         "color": "{{syntax.function}}"
+      },
+      "tag.component.jsx": {
+        "color": "{{syntax.constant}}"
+      },
+      "attribute.jsx": {
+        "color": "{{syntax.property}}"
       }
     }
   }

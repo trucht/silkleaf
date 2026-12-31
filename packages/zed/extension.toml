@@ -1,6 +1,6 @@
 id = "silkleaf-theme"
 name = "Silkleaf"
-version = "0.9.0"
+version = "0.9.1"
 schema_version = 1
 authors = ["Truc (trucht)"]
 description = "A bamboo grove at three times of day. Glow brings morning mist, Blush filters afternoon sunlight, and Hush pairs moonlight with fireflies."

@@ -1,9 +1,9 @@
 import {zip} from './archive.mjs'
 import {generate} from './builder.mjs'
-import {pkg,read,writeSet} from './common.mjs'
+import {config,read,writeSet} from './common.mjs'
 
 export const directory='packages/zed'
-export const archiveName='Silkleaf-Zed-'+pkg.version+'.zip'
+export const archiveName='Silkleaf-Zed-'+config.zedVersion+'.zip'
 
 // Zed reads these files from a Git commit, so they must be tracked alongside the generator.
 export function zedFiles() {
@@ -11,7 +11,7 @@ export function zedFiles() {
   const manifest=[
     'id = "silkleaf-theme"',
     'name = "Silkleaf"',
-    'version = "'+pkg.version+'"',
+    'version = "'+config.zedVersion+'"',
     'schema_version = 1',
     'authors = ["Truc (trucht)"]',
     'description = "A bamboo grove at three times of day. Glow brings morning mist, Blush filters afternoon sunlight, and Hush pairs moonlight with fireflies."',

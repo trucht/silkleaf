@@ -19,12 +19,12 @@ The [Mac bundle](https://github.com/trucht/silkleaf/releases/download/v0.9.0/Sil
 | App | How to install |
 | --- | --- |
 | VS Code | Download the [VSIX](https://github.com/trucht/silkleaf/releases/download/v0.9.0/silkleaf-0.9.0.vsix) and run **Extensions: Install from VSIX…**. Press **⌘K**, then **⌘T** and search for **Silkleaf**. |
-| Zed | Download the [Zed extension](https://github.com/trucht/silkleaf/releases/download/zed-v0.9.0/Silkleaf-Zed-0.9.0.zip), unzip it and select the `silkleaf-theme` folder in **Install Dev Extension**. [Other install options](docs/INSTALL.md#zed) |
+| Zed | Download the [Zed extension 0.9.1](https://github.com/trucht/silkleaf/releases/download/zed-v0.9.1/Silkleaf-Zed-0.9.1.zip), unzip it and select the `silkleaf-theme` folder in **Install Dev Extension**. [Installation and updates](docs/INSTALL.md#zed) |
 | iTerm2 | Import the three `.itermcolors` files from the Mac bundle under **Settings → Profiles → Colors → Color Presets**. Choose a preset for your profile. |
 
 Download [the offline preview](https://github.com/trucht/silkleaf/releases/download/v0.9.0/Silkleaf-Preview.html) and open it in a browser to compare 58 roles per theme, search by name and copy HEX values. The illustrated scenes appear in the preview only.
 
-This is the **0.9.0 beta**. The VS Code extension ID is `trucht.silkleaf`. If you tried the development build, remove `silkleaf-local.silkleaf` before installing this version. If something looks off, [open an issue](https://github.com/trucht/silkleaf/issues) with the app version, language, variant and a small sample. Remove any private information from screenshots.
+The Mac bundle is at **0.9.0 beta**. For the latest JSX colors and panel contrast in Zed, use the [standalone 0.9.1 release](https://github.com/trucht/silkleaf/releases/tag/zed-v0.9.1). The VS Code extension ID is `trucht.silkleaf`. If you tried the development build, remove `silkleaf-local.silkleaf` before installing this version. If something looks off, [open an issue](https://github.com/trucht/silkleaf/issues) with the app version, language, variant and a small sample. Remove any private information from screenshots.
 
 ## Build with Sprout
 
@@ -76,7 +76,7 @@ To style a web preview, include `dist/palette/silkleaf.css`, add `data-silkleaf=
 
 The [Zed package](packages/zed) contains the manifest, the theme family and its MIT license. Only this directory is covered by [that license](packages/zed/LICENSE). Sprout, the artwork and the other ports are outside its scope.
 
-After editing the Zed template, version or shared colors, run `npm run sync:zed` and commit the resulting changes in `packages/zed/`. Run `npm test` to verify the checked-in theme matches Sprout. Run `npm run pack:zed` to create the standalone extension archive.
+Zed uses [port-specific colors](ports/zed/tokens.json) for panels, selections, active lines and Blush syntax. Its release version lives in `silkleaf.zedVersion` in `package.json`. After editing the Zed template, colors or version, run `npm run sync:zed` and commit the resulting changes in `packages/zed/`. Run `npm test` to verify the checked-in theme matches Sprout. Run `npm run pack:zed` to create the standalone extension archive.
 
 ## Color contract
 

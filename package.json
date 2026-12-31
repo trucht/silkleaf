@@ -18,6 +18,7 @@
     "author": "Truc",
     "publisher": "trucht",
     "extension": "silkleaf",
+    "zedVersion": "0.9.1",
     "vscode": "^1.90.0"
   }
 }

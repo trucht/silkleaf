@@ -21,12 +21,12 @@
         "terminal.foreground": "#2A4052",
         "terminal.bright_foreground": "#2A4052",
         "surface.background": "#EBF2F2",
-        "panel.background": "#EBF2F2",
-        "status_bar.background": "#EBF2F2",
-        "tab_bar.background": "#EBF2F2",
-        "tab.inactive_background": "#EBF2F2",
-        "title_bar.background": "#EBF2F2",
-        "title_bar.inactive_background": "#EBF2F2",
+        "panel.background": "#DCEAE5",
+        "status_bar.background": "#DCEAE5",
+        "tab_bar.background": "#DCEAE5",
+        "tab.inactive_background": "#DCEAE5",
+        "title_bar.background": "#DCEAE5",
+        "title_bar.inactive_background": "#DCEAE5",
         "elevated_surface.background": "#FFFFFF",
         "element.background": "#FFFFFF",
         "editor.subheader.background": "#FFFFFF",
@@ -61,14 +61,14 @@
         "pane.focused_border": "#9D3548",
         "panel.focused_border": "#9D3548",
         "link_text.hover": "#0B4C40",
-        "element.selected": "#DEEDE3",
+        "element.selected": "#B6D4C7",
         "element.active": "#DEEDE3",
-        "ghost_element.selected": "#DEEDE3",
+        "ghost_element.selected": "#B6D4C7",
         "ghost_element.active": "#DEEDE3",
         "element.hover": "#E3EFEB",
         "ghost_element.hover": "#E3EFEB",
         "editor.highlighted_line.background": "#E3EFEB",
-        "editor.active_line.background": "#E9F3EE",
+        "editor.active_line.background": "#E0EFE7",
         "border.transparent": "#F4FAFF00",
         "ghost_element.background": "#F4FAFF00",
         "scrollbar.track.background": "#F4FAFF00",
@@ -423,6 +423,12 @@
           },
           "function.definition": {
             "color": "#0B4C40"
+          },
+          "tag.component.jsx": {
+            "color": "#984F37"
+          },
+          "attribute.jsx": {
+            "color": "#46632A"
           }
         }
       }
@@ -445,12 +451,12 @@
         "terminal.foreground": "#F1F6E9",
         "terminal.bright_foreground": "#F1F6E9",
         "surface.background": "#394E42",
-        "panel.background": "#394E42",
-        "status_bar.background": "#394E42",
-        "tab_bar.background": "#394E42",
-        "tab.inactive_background": "#394E42",
-        "title_bar.background": "#394E42",
-        "title_bar.inactive_background": "#394E42",
+        "panel.background": "#304539",
+        "status_bar.background": "#304539",
+        "tab_bar.background": "#304539",
+        "tab.inactive_background": "#304539",
+        "title_bar.background": "#304539",
+        "title_bar.inactive_background": "#304539",
         "elevated_surface.background": "#33463C",
         "element.background": "#33463C",
         "editor.subheader.background": "#33463C",
@@ -485,14 +491,14 @@
         "pane.focused_border": "#F5C2C0",
         "panel.focused_border": "#F5C2C0",
         "link_text.hover": "#9DE0AD",
-        "element.selected": "#304839",
+        "element.selected": "#1D3127",
         "element.active": "#304839",
-        "ghost_element.selected": "#304839",
+        "ghost_element.selected": "#1D3127",
         "ghost_element.active": "#304839",
         "element.hover": "#364B40",
         "ghost_element.hover": "#364B40",
         "editor.highlighted_line.background": "#364B40",
-        "editor.active_line.background": "#3D5145",
+        "editor.active_line.background": "#354A3C",
         "border.transparent": "#445A4E00",
         "ghost_element.background": "#445A4E00",
         "scrollbar.track.background": "#445A4E00",
@@ -690,16 +696,16 @@
             "color": "#FFBF83"
           },
           "boolean": {
-            "color": "#F5C2C0"
+            "color": "#E7C3B8"
           },
           "constant": {
-            "color": "#F5C2C0"
+            "color": "#E7C3B8"
           },
           "constant.builtin": {
-            "color": "#F5C2C0"
+            "color": "#E7C3B8"
           },
           "constant.macro": {
-            "color": "#F5C2C0"
+            "color": "#E7C3B8"
           },
           "float": {
             "color": "#FFBF83"
@@ -828,7 +834,7 @@
             "font_weight": 700
           },
           "enumMember": {
-            "color": "#F5C2C0"
+            "color": "#E7C3B8"
           },
           "keyword.control.return": {
             "color": "#CFE987"
@@ -847,6 +853,12 @@
           },
           "function.definition": {
             "color": "#9DE0AD"
+          },
+          "tag.component.jsx": {
+            "color": "#E7C3B8"
+          },
+          "attribute.jsx": {
+            "color": "#D6ECBE"
           }
         }
       }
@@ -869,12 +881,12 @@
         "terminal.foreground": "#D9E5DB",
         "terminal.bright_foreground": "#D9E5DB",
         "surface.background": "#162425",
-        "panel.background": "#162425",
-        "status_bar.background": "#162425",
-        "tab_bar.background": "#162425",
-        "tab.inactive_background": "#162425",
-        "title_bar.background": "#162425",
-        "title_bar.inactive_background": "#162425",
+        "panel.background": "#1C322F",
+        "status_bar.background": "#1C322F",
+        "tab_bar.background": "#1C322F",
+        "tab.inactive_background": "#1C322F",
+        "title_bar.background": "#1C322F",
+        "title_bar.inactive_background": "#1C322F",
         "elevated_surface.background": "#1D3031",
         "element.background": "#1D3031",
         "editor.subheader.background": "#1D3031",
@@ -909,14 +921,14 @@
         "pane.focused_border": "#E5A17D",
         "panel.focused_border": "#E5A17D",
         "link_text.hover": "#9BD5B2",
-        "element.selected": "#293D3C",
+        "element.selected": "#304E46",
         "element.active": "#293D3C",
-        "ghost_element.selected": "#293D3C",
+        "ghost_element.selected": "#304E46",
         "ghost_element.active": "#293D3C",
         "element.hover": "#26383A",
         "ghost_element.hover": "#26383A",
         "editor.highlighted_line.background": "#26383A",
-        "editor.active_line.background": "#223333",
+        "editor.active_line.background": "#233A35",
         "border.transparent": "#12202100",
         "ghost_element.background": "#12202100",
         "scrollbar.track.background": "#12202100",
@@ -1271,6 +1283,12 @@
           },
           "function.definition": {
             "color": "#9BD5B2"
+          },
+          "tag.component.jsx": {
+            "color": "#E5A17D"
+          },
+          "attribute.jsx": {
+            "color": "#C4DCB0"
           }
         }
       }

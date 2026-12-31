@@ -26,15 +26,19 @@ Choose one installation method to avoid duplicate theme names.
 
 ### Install the extension
 
-1. Download [Silkleaf-Zed-0.9.0.zip](https://github.com/trucht/silkleaf/releases/download/zed-v0.9.0/Silkleaf-Zed-0.9.0.zip) and unzip it to a folder you plan to keep. When working from the source checkout, use `packages/zed/` instead.
+1. Download [Silkleaf-Zed-0.9.1.zip](https://github.com/trucht/silkleaf/releases/download/zed-v0.9.1/Silkleaf-Zed-0.9.1.zip) and unzip it to a folder you plan to keep. When working from the source checkout, use `packages/zed/` instead.
 2. In Zed, open the Command Palette with **⇧⌘P** and run **zed: install dev extension**. Select the folder containing `extension.toml`.
 3. Run **theme selector: toggle** and search for **Silkleaf**. Select **Silkleaf Glow**, **Silkleaf Blush** or **Silkleaf Hush**.
 4. To remove it, switch to another theme, then uninstall the development extension from the Extensions view before moving or deleting its folder.
 
-### Install just the JSON from the Mac bundle
+### Update an existing installation
+
+If you installed the development extension, replace its manifest and theme file in the same folder with the ones from the new archive. Open **Extensions** in Zed and choose **Rebuild** next to Silkleaf. If you installed just the JSON, replace your existing `silkleaf.json` with `silkleaf-theme/themes/silkleaf.json` from the archive and restart Zed.
+
+### Install just the JSON
 
 1. In Finder, press **⇧⌘G** and enter `~/.config/zed`. Create the `themes` folder there if needed. If the parent folders do not exist yet, run `mkdir -p "$HOME/.config/zed/themes"` in Terminal.
-2. Copy **Zed/silkleaf.json** to `~/.config/zed/themes/silkleaf.json`. If you use a custom Zed configuration directory, use its `themes` folder.
+2. Copy **silkleaf-theme/themes/silkleaf.json** from the standalone extension to `~/.config/zed/themes/silkleaf.json`. If you use a custom Zed configuration directory, use its `themes` folder. The Mac 0.9.0 bundle contains an earlier copy in **Zed/silkleaf.json**.
 3. Quit and reopen Zed. Open the Command Palette with **⇧⌘P**, run **theme selector: toggle** and search for **Silkleaf**.
 
 The single JSON file contains all three variants. If you use automatic light and dark switching, select Glow for light and either Blush or Hush for dark.
