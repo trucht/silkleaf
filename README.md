@@ -1,36 +1,70 @@
-# <img src="assets/silkleaf-title.svg" width="218" alt="Silkleaf">
+<h1 align="center">
+  <img src="assets/silkleaf-title.svg" width="228" alt="Silkleaf">
+</h1>
 
-A bamboo grove at three times of day. One color family for VS Code, Zed and iTerm2 on macOS.
+<p align="center">
+  <em>A bamboo grove at three times of day.</em><br>
+  Color themes for VS Code, Zed and iTerm2 on macOS.
+</p>
 
-[**Download for Mac**](https://github.com/trucht/silkleaf/releases/download/v0.9.0/Silkleaf-Mac-0.9.0.zip) · [Installation](docs/INSTALL.md) · [Release notes](https://github.com/trucht/silkleaf/releases/tag/v0.9.0) · [Design tokens](tokens/silkleaf.tokens.json)
+<p align="center">
+  <img width="32%" src="docs/grove/glow.png" alt="Glow · Morning mist in a bamboo grove">
+  <img width="32%" src="docs/grove/blush.png" alt="Blush · Afternoon sunlight on the path">
+  <img width="32%" src="docs/grove/hush.png" alt="Hush · Fireflies in the moonlit grove"><br>
+  <img width="32%" src="docs/grove/glow.svg" alt="Glow · Light sky, ink and terracotta in TSX">
+  <img width="32%" src="docs/grove/blush.svg" alt="Blush · Bamboo green, honey and Rose Clay in TSX">
+  <img width="32%" src="docs/grove/hush.svg" alt="Hush · Deep green, moonlight and firefly yellow in TSX">
+</p>
 
-![Silkleaf color preview. Glow, Blush and Hush shown side by side with the same code sample, Git states and terminal colors.](assets/silkleaf.png)
+<p align="center">
+  <a href="#install"><strong>Install</strong></a> &nbsp;·&nbsp;
+  <a href="#palette">Palette</a> &nbsp;·&nbsp;
+  <a href="#build-with-sprout">Sprout</a> &nbsp;·&nbsp;
+  <a href="CONTRIBUTING.md">Contribute</a>
+</p>
 
-| Theme | Scene | Background | Appearance |
+Watch the `<Bamboo>` tag change from terracotta in **Glow** to Rose Clay in **Blush** and warm copper in **Hush**. These TSX examples use the [Zed palette](packages/zed/themes/silkleaf.json). The illustrations appear only in the preview.
+
+## Install
+
+| App | Download | On your Mac |
+| --- | --- | --- |
+| [VS Code](docs/INSTALL.md#vs-code) | [VSIX 0.9.0](https://github.com/trucht/silkleaf/releases/download/v0.9.0/silkleaf-0.9.0.vsix) | Run **Extensions: Install from VSIX…**, then press **⌘K ⌘T** and search for **Silkleaf**. |
+| [Zed](docs/INSTALL.md#zed) | [Extension 0.9.1](https://github.com/trucht/silkleaf/releases/download/zed-v0.9.1/Silkleaf-Zed-0.9.1.zip) | Unzip, run **zed: install dev extension** and select the `silkleaf-theme` folder. Open the theme selector and search for **Silkleaf**. |
+| [iTerm2](docs/INSTALL.md#iterm2) | [Mac bundle 0.9.0](https://github.com/trucht/silkleaf/releases/download/v0.9.0/Silkleaf-Mac-0.9.0.zip) | Import the three `.itermcolors` files under **Settings → Profiles → Colors → Color Presets**. |
+
+The [Mac bundle](https://github.com/trucht/silkleaf/releases/tag/v0.9.0) includes themes for all three apps, examples and an offline guide. It ships with an earlier Zed theme. For the colors shown above, use the [standalone Zed release](https://github.com/trucht/silkleaf/releases/tag/zed-v0.9.1).
+
+[Installation and updates](docs/INSTALL.md) · [Report an issue](https://github.com/trucht/silkleaf/issues/new)
+
+## Palette
+
+In Zed, JSX components, constants and booleans share one color. Props use the leaf green of object properties. In **Blush**, this keeps Rose Clay distinct from the orange used for numbers.
+
+<!-- zed-colors -->
+
+| Role | Glow | Blush | Hush |
 | --- | --- | --- | --- |
-| **Glow** | Morning mist, ink and terracotta | `#F4FAFF` | Light |
-| **Blush** | Afternoon sun through the leaves | `#445A4E` | Dark |
-| **Hush** | Moonlight and fireflies | `#122021` | Dark |
+| Editor | `#F4FAFF` | `#445A4E` | `#122021` |
+| Panel | `#DCEAE5` | `#304539` | `#1C322F` |
+| Active line | `#E0EFE7` | `#354A3C` | `#233A35` |
+| Selected item | `#B6D4C7` | `#1D3127` | `#304E46` |
+| Text | `#2A4052` | `#F1F6E9` | `#D9E5DB` |
+| Keyword | `#58701C` | `#CFE987` | `#B1D08D` |
+| Function | `#0B4C40` | `#9DE0AD` | `#9BD5B2` |
+| Type | `#202B25` | `#FFE5A0` | `#D6E9ED` |
+| JSX component | `#984F37` | `#E7C3B8` | `#E5A17D` |
+| JSX prop | `#46632A` | `#D6ECBE` | `#C4DCB0` |
+| Number | `#984F37` | `#FFBF83` | `#F4E586` |
+| String | `#785D36` | `#F5EAC1` | `#E3DDB7` |
 
-## Try Silkleaf
+<!-- end zed-colors -->
 
-The [Mac bundle](https://github.com/trucht/silkleaf/releases/download/v0.9.0/Silkleaf-Mac-0.9.0.zip) includes all three themes for each app, a local guide and samples. No build tools are needed.
-
-| App | How to install |
-| --- | --- |
-| VS Code | Download the [VSIX](https://github.com/trucht/silkleaf/releases/download/v0.9.0/silkleaf-0.9.0.vsix) and run **Extensions: Install from VSIX…**. Press **⌘K**, then **⌘T** and search for **Silkleaf**. |
-| Zed | Download the [Zed extension 0.9.1](https://github.com/trucht/silkleaf/releases/download/zed-v0.9.1/Silkleaf-Zed-0.9.1.zip), unzip it and select the `silkleaf-theme` folder in **Install Dev Extension**. [Installation and updates](docs/INSTALL.md#zed) |
-| iTerm2 | Import the three `.itermcolors` files from the Mac bundle under **Settings → Profiles → Colors → Color Presets**. Choose a preset for your profile. |
-
-Download [the offline preview](https://github.com/trucht/silkleaf/releases/download/v0.9.0/Silkleaf-Preview.html) and open it in a browser to compare 58 roles per theme, search by name and copy HEX values. The illustrated scenes appear in the preview only.
-
-The Mac bundle is at **0.9.0 beta**. For the latest JSX colors and panel contrast in Zed, use the [standalone 0.9.1 release](https://github.com/trucht/silkleaf/releases/tag/zed-v0.9.1). The VS Code extension ID is `trucht.silkleaf`. If you tried the development build, remove `silkleaf-local.silkleaf` before installing this version. If something looks off, [open an issue](https://github.com/trucht/silkleaf/issues) with the app version, language, variant and a small sample. Remove any private information from screenshots.
+[Shared design tokens](tokens/silkleaf.tokens.json) · [Zed overrides](ports/zed/tokens.json) · [Offline palette for Mac 0.9.0](https://github.com/trucht/silkleaf/releases/download/v0.9.0/Silkleaf-Preview.html)
 
 ## Build with Sprout
 
-Sprout is the command-line tool behind Silkleaf. One template per application generates Glow, Blush and Hush from the same design tokens.
-
-To work on Sprout, use Node.js 22.2 or later. All build and test code uses the Node standard library. No package installation, login or network access is required.
+Sprout generates all three variants from [58 color roles](tokens/silkleaf.tokens.json) and one template per app. Use Node.js 22.2 or later. The build and tests run offline with no dependencies to install.
 
 ```sh
 node bin/sprout.mjs build
@@ -39,9 +73,12 @@ npm test
 node bin/sprout.mjs pack
 ```
 
-Open `dist/Silkleaf-Preview.html` for a color comparison. Open `release/` for the local Mac bundle. On macOS, you can also run `open dist/Silkleaf-Preview.html`. The preview works offline and contains no analytics or external assets.
+Open `dist/Silkleaf-Preview.html` to explore the shared palette. The Mac bundle is in `release/`.
 
-## CLI
+<details>
+<summary>Sprout commands and generated files</summary>
+
+### CLI
 
 Run commands from this directory with `node bin/sprout.mjs` or `./bin/sprout.mjs`. The executable resolves the project relative to its own location.
 
@@ -60,7 +97,7 @@ Run commands from this directory with `node bin/sprout.mjs` or `./bin/sprout.mjs
 
 The main tasks are available as `npm run build`, `npm run check` and `npm run pack:mac`. Run a build before checking a fresh source tree. A check reads expected paths. It leaves unrelated output files alone. Mac packages are assembled from the current build in memory, so old files cannot be swept into a release.
 
-## Outputs
+### Outputs
 
 | Folder in dist | Contents |
 | --- | --- |
@@ -72,16 +109,27 @@ The main tasks are available as `npm run build`, `npm run check` and `npm run pa
 
 To style a web preview, include `dist/palette/silkleaf.css`, add `data-silkleaf="hush"` to a parent element and reference `var(--silkleaf-background-base)` or `var(--silkleaf-syntax-keyword)`.
 
-## Zed extension
+</details>
 
-The [Zed package](packages/zed) contains the manifest, the theme family and its MIT license. Only this directory is covered by [that license](packages/zed/LICENSE). Sprout, the artwork and the other ports are outside its scope.
+<details>
+<summary>Color checks and Zed packaging</summary>
 
-Zed uses [port-specific colors](ports/zed/tokens.json) for panels, selections, active lines and Blush syntax. Its release version lives in `silkleaf.zedVersion` in `package.json`. After editing the Zed template, colors or version, run `npm run sync:zed` and commit the resulting changes in `packages/zed/`. Run `npm test` to verify the checked-in theme matches Sprout. Run `npm run pack:zed` to create the standalone extension archive.
+### Zed extension
 
-## Color contract
+Zed uses [port-specific colors](ports/zed/tokens.json) for panels, selections, active lines and Blush syntax. Its release version lives in `silkleaf.zedVersion` in `package.json`. After editing the Zed template, colors or version, run `npm run sync:zed` and then `node docs/grove/sync.mjs` to refresh the README examples and palette. Verify the result with `npm test` and `node docs/grove/sync.mjs --check`. Commit the updated package and documentation together. Run `npm run pack:zed` to create the standalone archive.
+
+### Color contract
 
 The source is [silkleaf.tokens.json](tokens/silkleaf.tokens.json). Every variant has the same 58 roles. A role holds an opaque sRGB color or a reference within that variant. The 17 original palette keys per variant are preserved in the token metadata. `dist/palette/roles.json` contains the resolved values by variant and role. `dist/palette/palette.json` retains the earlier Port Kit format.
 
 Sprout checks the selected syntax and text pairs on the editor, surfaces, active line, selections, hover and Git backgrounds. It checks terminal foreground colors against the base, plus accent, ribbon, search and Git pairs. The minimum ratio is 4.5 for those text pairs and 3 for cursor and focus against the tested backgrounds. The report covers 519 pairs across three variants. It does not simulate every rendering engine, alpha blend, terminal setting or language grammar.
 
 The test suite also fingerprints all 174 approved color assignments. Changing a template cannot silently modify that baseline. See [Contributing](CONTRIBUTING.md) for examples and checks.
+
+</details>
+
+## Contribute
+
+[Add a port](CONTRIBUTING.md) or [report a color issue](https://github.com/trucht/silkleaf/issues/new). Include the app version, language, variant and a small example. Remove private information from screenshots.
+
+The [MIT license](packages/zed/LICENSE) applies only to the [Zed extension](packages/zed). The artwork, Sprout and other ports are outside its scope.

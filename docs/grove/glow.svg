@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="448" height="428" viewBox="0 0 448 428" role="img">
+  <title>Glow · TSX in Zed</title>
+  <rect width="448" height="428" fill="#F4FAFF"/>
+  <rect width="448" height="78" fill="#DCEAE5"/>
+  <text x="25" y="52" font-family="Georgia,serif" font-size="40" font-style="italic" fill="#2A4052">Glow</text>
+  <circle cx="229" cy="39" r="9" fill="#58701C"><title>keyword #58701C</title></circle>
+  <circle cx="258" cy="39" r="9" fill="#0B4C40"><title>function #0B4C40</title></circle>
+  <circle cx="287" cy="39" r="9" fill="#202B25"><title>type #202B25</title></circle>
+  <circle cx="316" cy="39" r="9" fill="#984F37"><title>tag.component.jsx #984F37</title></circle>
+  <circle cx="345" cy="39" r="9" fill="#46632A"><title>attribute.jsx #46632A</title></circle>
+  <circle cx="374" cy="39" r="9" fill="#984F37"><title>number #984F37</title></circle>
+  <circle cx="403" cy="39" r="9" fill="#785D36"><title>string #785D36</title></circle>
+  <rect y="166" width="448" height="34" fill="#E0EFE7"/>
+  <g font-family="ui-monospace,Menlo,Consolas,'Liberation Mono',monospace" font-size="24" fill="#2A4052" xml:space="preserve">
+    <text x="24" y="123"><tspan fill="#58701C">function</tspan> <tspan fill="#0B4C40">Grove</tspan>(<tspan fill="#4C5F67">sky</tspan>: <tspan fill="#202B25">Sky</tspan>) {</text>
+    <text x="24" y="157">  <tspan fill="#58701C">return</tspan> (</text>
+    <text x="24" y="191">    &lt;<tspan fill="#984F37">Bamboo</tspan></text>
+    <text x="24" y="225">      <tspan fill="#46632A">light</tspan><tspan fill="#536257">=</tspan>{<tspan fill="#4C5F67">sky</tspan>.<tspan fill="#46632A">light</tspan>}</text>
+    <text x="24" y="259">      <tspan fill="#46632A">leaves</tspan><tspan fill="#536257">=</tspan>{<tspan fill="#984F37">12</tspan>}</text>
+    <text x="24" y="293">      <tspan fill="#46632A">wind</tspan><tspan fill="#536257">=</tspan><tspan fill="#785D36">&quot;gentle&quot;</tspan></text>
+    <text x="24" y="327">    /&gt;</text>
+    <text x="24" y="361">  )</text>
+    <text x="24" y="395">}</text>
+  </g>
+</svg>
