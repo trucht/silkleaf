@@ -2,10 +2,14 @@
   <img src="assets/silkleaf-title.svg" width="218" alt="Silkleaf">
 </h1>
 
+<!-- intro -->
+
 <p align="center">
   <em>A bamboo grove at three times of day.</em><br>
-  Color themes for your editor, terminal and shell.
+  Color themes for <a href="ports/vscode">VS Code</a>, <a href="ports/zed">Zed</a>, <a href="ports/neovim">Neovim</a>, <a href="ports/iterm2">iTerm2</a>, <a href="ports/tmux">tmux</a>, <a href="ports/starship">Starship</a> and <a href="ports/fzf">fzf</a>.
 </p>
+
+<!-- end intro -->
 
 <table>
   <tr>
@@ -29,48 +33,116 @@
 
 ## Install
 
-Choose an app for setup instructions or download its package. Each includes **Glow**, **Blush** and **Hush**.
+Download the theme for your app. Each file includes **Glow**, **Blush** and **Hush**.
 
-<!-- ports -->
+<!-- apps -->
 
 <table>
   <tr>
-    <td width="320" align="center" valign="top">
-      <strong><a href="ports/vscode">VS Code</a></strong><br>
-      <a href="https://github.com/trucht/silkleaf/releases/latest/download/silkleaf.vsix">Download VSIX</a>
-    </td>
-    <td width="320" align="center" valign="top">
-      <strong><a href="ports/zed">Zed</a></strong><br>
-      <a href="https://github.com/trucht/silkleaf/releases/latest/download/Silkleaf-Zed.zip">Extension ZIP</a>
-    </td>
-    <td width="320" align="center" valign="top">
-      <strong><a href="ports/iterm2">iTerm2</a></strong><br>
-      <a href="https://github.com/trucht/silkleaf/releases/latest/download/Silkleaf-iTerm2.zip">Presets ZIP</a>
-    </td>
+    <th width="225" align="left">Code editors</th>
+    <th width="405" align="left">What changes</th>
+    <th width="310" align="left">Get started</th>
+  </tr>
+  <tr>
+    <td><strong>VS Code</strong></td>
+    <td>Editor, sidebar and terminal</td>
+    <td><a href="ports/vscode" title="Set up Silkleaf for VS Code">Setup guide</a> · <a href="https://github.com/trucht/silkleaf/releases/latest/download/silkleaf.vsix" title="Download Silkleaf for VS Code">Download</a></td>
+  </tr>
+  <tr>
+    <td><strong>Zed</strong></td>
+    <td>Editor, tabs and panels</td>
+    <td><a href="ports/zed" title="Set up Silkleaf for Zed">Setup guide</a> · <a href="https://github.com/trucht/silkleaf/releases/latest/download/Silkleaf-Zed.zip" title="Download Silkleaf for Zed">Download</a></td>
+  </tr>
+  <tr>
+    <td><strong>Neovim</strong><sup>*</sup></td>
+    <td>Editor and syntax highlighting</td>
+    <td><a href="ports/neovim" title="Set up Silkleaf for Neovim">Setup guide</a> · <a href="https://github.com/trucht/silkleaf/releases/latest/download/Silkleaf-Neovim.zip" title="Download Silkleaf for Neovim">Download</a></td>
+  </tr>
+  <tr>
+    <th width="225" align="left">Terminal and shell</th>
+    <th width="405" align="left">What changes</th>
+    <th width="310" align="left">Get started</th>
+  </tr>
+  <tr>
+    <td><strong>iTerm2</strong></td>
+    <td>Terminal text, background and cursor</td>
+    <td><a href="ports/iterm2" title="Set up Silkleaf for iTerm2">Setup guide</a> · <a href="https://github.com/trucht/silkleaf/releases/latest/download/Silkleaf-iTerm2.zip" title="Download Silkleaf for iTerm2">Download</a></td>
+  </tr>
+  <tr>
+    <td><strong>tmux</strong><sup>*</sup></td>
+    <td>Status bar and pane borders</td>
+    <td><a href="ports/tmux" title="Set up Silkleaf for tmux">Setup guide</a> · <a href="https://github.com/trucht/silkleaf/releases/latest/download/Silkleaf-tmux.zip" title="Download Silkleaf for tmux">Download</a></td>
+  </tr>
+  <tr>
+    <td><strong>Starship</strong><sup>*</sup></td>
+    <td>Shell prompt and Git status</td>
+    <td><a href="ports/starship" title="Set up Silkleaf for Starship">Setup guide</a> · <a href="https://github.com/trucht/silkleaf/releases/latest/download/Silkleaf-Starship.zip" title="Download Silkleaf for Starship">Download</a></td>
+  </tr>
+  <tr>
+    <td><strong>fzf</strong><sup>*</sup></td>
+    <td>Search matches and selection</td>
+    <td><a href="ports/fzf" title="Set up Silkleaf for fzf">Setup guide</a> · <a href="https://github.com/trucht/silkleaf/releases/latest/download/Silkleaf-fzf.zip" title="Download Silkleaf for fzf">Download</a></td>
   </tr>
 </table>
 
-**In preview** &nbsp; [fzf](ports/fzf) ([ZIP](https://github.com/trucht/silkleaf/releases/latest/download/Silkleaf-fzf.zip)) · [Neovim](ports/neovim) ([ZIP](https://github.com/trucht/silkleaf/releases/latest/download/Silkleaf-Neovim.zip)) · [Starship](ports/starship) ([ZIP](https://github.com/trucht/silkleaf/releases/latest/download/Silkleaf-Starship.zip)) · [tmux](ports/tmux) ([ZIP](https://github.com/trucht/silkleaf/releases/latest/download/Silkleaf-tmux.zip))
+<sub>* These themes are ready to try. Colors may change as we test them.</sub>
 
-<!-- end ports -->
-
-[Mac bundle](https://github.com/trucht/silkleaf/releases/latest/download/Silkleaf-Mac.zip) (VS Code, Zed and iTerm2) · [All apps](https://github.com/trucht/silkleaf/releases/latest/download/Silkleaf-All.zip) · [Release notes and checksums](https://github.com/trucht/silkleaf/releases/latest)
+<!-- end apps -->
 
 <details>
-<summary><strong>Compare all three themes in Zed</strong></summary>
+<summary>Download themes for multiple apps</summary>
 
-<p align="center">
-  <img width="32%" src="docs/grove/glow.svg" alt="Glow · Light sky, ink and terracotta in TSX">
-  <img width="32%" src="docs/grove/blush.svg" alt="Blush · Bamboo green, honey and Rose Clay in TSX">
-  <img width="32%" src="docs/grove/hush.svg" alt="Hush · Deep green, moonlight and firefly yellow in TSX">
-</p>
-
-Watch the `<Bamboo>` tag change from terracotta in **Glow** to Rose Clay in **Blush** and warm copper in **Hush**. [Explore the Zed colors](docs/PALETTE.md#zed-colors).
+- [Mac bundle](https://github.com/trucht/silkleaf/releases/latest/download/Silkleaf-Mac.zip) includes VS Code, Zed and iTerm2.
+- [Complete collection](https://github.com/trucht/silkleaf/releases/latest/download/Silkleaf-All.zip) includes every app listed above.
 
 </details>
 
+## Preview the colors
+
+<!-- examples -->
+
+<details>
+<summary>Code editors</summary>
+
+**VS Code**
+
+![Glow, Blush and Hush in VS Code](ports/vscode/preview.svg)
+
+**Zed**
+
+![Glow, Blush and Hush in Zed](ports/zed/preview.svg)
+
+**Neovim**
+
+![Glow, Blush and Hush in Neovim](ports/neovim/preview.svg)
+
+</details>
+
+<details>
+<summary>Terminal and shell</summary>
+
+**iTerm2**
+
+![Glow, Blush and Hush in iTerm2](ports/iterm2/preview.svg)
+
+**tmux**
+
+![Glow, Blush and Hush in tmux](ports/tmux/preview.svg)
+
+**Starship**
+
+![Glow, Blush and Hush in Starship](ports/starship/preview.svg)
+
+**fzf**
+
+![Glow, Blush and Hush in fzf](ports/fzf/preview.svg)
+
+</details>
+
+<!-- end examples -->
+
 ---
 
-[Palette](docs/PALETTE.md) · [Build with Sprout](docs/SPROUT.md) · [Contribute](CONTRIBUTING.md) · [Report an issue](https://github.com/trucht/silkleaf/issues/new)
+[Release notes](https://github.com/trucht/silkleaf/releases/latest) · [Palette](docs/PALETTE.md) · [Build themes with Sprout](docs/SPROUT.md) · [Add another app](CONTRIBUTING.md) · [Report an issue](https://github.com/trucht/silkleaf/issues/new)
 
-<sub>The <a href="packages/zed/LICENSE">MIT license</a> covers only the <a href="packages/zed">Zed extension</a>. The artwork, Sprout and other ports are outside its scope.</sub>
+<sub>The <a href="packages/zed/LICENSE">MIT license</a> covers only the <a href="packages/zed">Zed extension</a>. It does not cover the artwork, Sprout or themes for other apps.</sub>

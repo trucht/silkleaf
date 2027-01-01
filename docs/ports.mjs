@@ -53,32 +53,71 @@ for(const [path,data] of generate('iterm2').files){
   files.push(['ports/iterm2/presets/'+path.slice('iterm2/'.length),data])
 }
 
-// Keep the main guides one click from the grove. Drafts never enter published().
-const guide=p=>'['+p.name+'](ports/'+p.id+')'
-const labels={vsix:'Download VSIX',zed:'Extension ZIP',itermcolors:'Presets ZIP'}
-const available=ports.filter(p=>p.status==='available')
-const preview=ports.filter(p=>p.status==='preview')
-const rows=[]
-// Use short rows so additional ports don't stretch the table on small screens.
-for(let i=0;i<available.length;i+=3){
-  const group=available.slice(i,i+3)
-  if(i)rows.push('')
-  rows.push('<table>','  <tr>')
-  for(const p of group){
-    rows.push('    <td width="320" align="center" valign="top">',
-      '      <strong><a href="ports/'+p.id+'">'+xml(p.name)+'</a></strong><br>',
-      '      <a href="'+download+p.asset+'">'+(labels[p.format]||'ZIP')+'</a>',
-      '    </td>')
+// Group by what the reader uses. Preview builds have the same links as stable builds.
+const categories=[
+  ['Code editors', ['vscode','zed','neovim']],
+  ['Terminal and shell', ['iterm2','tmux','starship','fzf']]
+]
+const descriptions={
+  vscode:'Editor, sidebar and terminal',
+  zed:'Editor, tabs and panels',
+  neovim:'Editor and syntax highlighting',
+  iterm2:'Terminal text, background and cursor',
+  tmux:'Status bar and pane borders',
+  starship:'Shell prompt and Git status',
+  fzf:'Search matches and selection'
+}
+const remaining=new Map(ports.map(p=>[p.id,p]))
+const groups=categories.map(([title,ids])=>{
+  const members=ids.map(id=>remaining.get(id)).filter(Boolean)
+  for(const p of members)remaining.delete(p.id)
+  return [title,members]
+}).filter(([,members])=>members.length)
+if(remaining.size)groups.push(['Other apps',[...remaining.values()]])
+const ordered=groups.flatMap(([,members])=>members)
+const links=ordered.map(p=>'<a href="ports/'+p.id+'">'+xml(p.name)+'</a>')
+const appList=links.length>1 ? links.slice(0,-1).join(', ')+' and '+links.at(-1) : links[0]
+
+function directory(prefix){
+  const rows=['<table>']
+  for(const [section,members] of groups){
+    rows.push('  <tr>',
+      '    <th width="225" align="left">'+section+'</th>',
+      '    <th width="405" align="left">What changes</th>',
+      '    <th width="310" align="left">Get started</th>',
+      '  </tr>')
+    for(const p of members){
+      const label=xml(p.name)
+      const guide='<a href="'+prefix+p.id+'" title="Set up Silkleaf for '+label+'">Setup guide</a>'
+      const asset='<a href="'+download+p.asset+'" title="Download Silkleaf for '+label+'">Download</a>'
+      rows.push('  <tr>',
+        '    <td><strong>'+label+'</strong>'+(p.status==='preview'?'<sup>*</sup>':'')+'</td>',
+        '    <td>'+xml(descriptions[p.id]??'App colors')+'</td>',
+        '    <td>'+guide+' · '+asset+'</td>',
+        '  </tr>')
+    }
   }
-  rows.push('  </tr>','</table>')
+  rows.push('</table>')
+  if(ordered.some(p=>p.status==='preview')){
+    rows.push('','<sub>* These themes are ready to try. Colors may change as we test them.</sub>')
+  }
+  return rows.join('\n')
 }
-if(preview.length){
-  if(rows.length)rows.push('')
-  const links=preview.map(p=>guide(p)+' ([ZIP]('+download+p.asset+'))')
-  rows.push('**In preview** &nbsp; '+links.join(' · '))
+
+const samples=groups.map(([section,members])=>{
+  const examples=members.map(p=>'**'+p.name+'**\n\n![Glow, Blush and Hush in '+p.name+'](ports/'+p.id+'/preview.svg)')
+  return '<details>\n<summary>'+section+'</summary>\n\n'+examples.join('\n\n')+'\n\n</details>'
+}).join('\n\n')
+
+function replaceBlock(source,key,body){
+  const start='<!-- '+key+' -->',end='<!-- end '+key+' -->'
+  const from=source.indexOf(start),to=source.indexOf(end)
+  ensure(from>=0 && to>from,'Missing '+key+' markers')
+  return source.slice(0,from)+start+'\n\n'+body+'\n\n'+source.slice(to)
 }
-const readme=text('README.md')
-const section=/<!-- ports -->[\s\S]+?<!-- end ports -->/
-ensure(section.test(readme),'Missing port table markers')
-files.push(['README.md',readme.replace(section,'<!-- ports -->\n\n'+rows.join('\n')+'\n\n<!-- end ports -->')])
+let home=replaceBlock(text('README.md'),'apps',directory('ports/'))
+home=replaceBlock(home,'examples',samples)
+home=replaceBlock(home,'intro','<p align="center">\n  <em>A bamboo grove at three times of day.</em><br>\n  Color themes for '+appList+'.\n</p>')
+files.push(['README.md',home])
+files.push(['ports/README.md',replaceBlock(text('ports/README.md'),'apps',directory(''))])
 writeSet('.',files,process.argv.includes('--check'))

@@ -11,22 +11,24 @@ node bin/sprout.mjs pack
 
 Open `dist/Silkleaf-Preview.html` to explore the shared palette. The Mac bundle is in `release/`. For one app, run `node bin/sprout.mjs pack iterm2`. See the [release guide](RELEASING.md) for the complete collection.
 
-## CLI
+## Commands
+
+Each folder in [`ports/`](../ports) contains one app’s theme. Use the folder name as the app ID. For example, `pack neovim` builds the Neovim ZIP.
 
 Start each command with `node bin/sprout.mjs` or `./bin/sprout.mjs`. The executable resolves the project relative to its own location.
 
 | Command | Result |
 | --- | --- |
-| `list` | Show primary and community ports |
-| `build` | Render all ports, color exports and preview |
+| `list` | List the apps you can build themes for |
+| `build` | Build themes for every app, export colors and generate the preview |
 | `build zed` | Regenerate only Zed, with all three variants |
 | `check` | Compare generated files byte for byte and test role mappings and contrast |
-| `check vscode` | Verify a single port without writing files |
+| `check vscode` | Check the VS Code theme without writing files |
 | `pack` | Rebuild and create a versioned local Mac ZIP |
-| `pack <port>` | Build just one app package |
-| `pack all` | Prepare all published ports, bundles and checksums |
+| `pack <app-id>` | Build just one app package |
+| `pack all` | Prepare every app download, bundle and checksum |
 | `preview` | Write the gallery without building other files |
-| `add my-app json` | Create a new port template. Existing folders are protected |
+| `add my-app json` | Create a template for a new app. Existing folders are protected |
 | `render my-theme.conf` | Render an external template into `dist/custom/` |
 | `--help` | List commands |
 
@@ -39,14 +41,14 @@ The main tasks are available as `npm run build`, `npm run check` and `npm run pa
 | `vscode/` | Local VSIX and unpacked extension with three themes, TextMate rules, semantic tokens and terminal colors |
 | `zed/` | One theme family in `silkleaf.json` |
 | `iterm2/` | Three sRGB color presets for macOS |
-| `neovim/`, `fzf/`, `tmux/`, `starship/` | Preview ports, three variants each |
+| `neovim/`, `fzf/`, `tmux/`, `starship/` | Themes in testing, three variants each |
 | `palette/` | English design tokens, resolved roles, legacy palette, CSS variables and a contrast report |
 
 To style a web preview, include `dist/palette/silkleaf.css`, add `data-silkleaf="hush"` to a parent element and reference `var(--silkleaf-background-base)` or `var(--silkleaf-syntax-keyword)`.
 
 ## Zed extension
 
-Zed uses [port-specific colors](../ports/zed/tokens.json) for panels, selections, active lines and Blush syntax. Its release version lives in [the port manifest](../ports/zed/manifest.json). After editing the Zed template, colors or version, run `npm run sync:zed` and then `npm run sync:docs` to refresh the docs, preset files and previews. Verify the result with `npm test` and `npm run check:docs`. Commit the updated package and documentation together. Run `npm run pack:zed` to create the standalone archive.
+Zed uses [custom colors](../ports/zed/tokens.json) for panels, selections, active lines and Blush syntax. Its release version lives in [the Zed manifest](../ports/zed/manifest.json). After editing the Zed template, colors or version, run `npm run sync:zed` and then `npm run sync:docs` to refresh the docs, preset files and previews. Verify the result with `npm test` and `npm run check:docs`. Commit the updated package and documentation together. Run `npm run pack:zed` to create the standalone archive.
 
 ## Color contract
 
@@ -56,4 +58,4 @@ Sprout checks the selected syntax and text pairs on the editor, surfaces, active
 
 The test suite also fingerprints all 174 approved color assignments. Changing a template cannot silently modify that baseline. See [Contributing](../CONTRIBUTING.md) for examples and checks.
 
-[All apps](../README.md#install) · [Palette](PALETTE.md) · [Add a port](../CONTRIBUTING.md) · [Release guide](RELEASING.md)
+[All apps](../README.md#install) · [Palette](PALETTE.md) · [Add an app](../CONTRIBUTING.md) · [Release guide](RELEASING.md)

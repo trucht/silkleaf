@@ -33,6 +33,6 @@ In Zed, JSX components, constants and booleans share one color. Props use the le
 
 <!-- end zed-colors -->
 
-The table and TSX samples come from the [packaged Zed theme](../packages/zed/themes/silkleaf.json). Other apps use the shared palette unless their port specifies a different mapping.
+The table and TSX samples come from the [packaged Zed theme](../packages/zed/themes/silkleaf.json). Other apps use the shared palette unless they assign colors differently.
 
 [All apps](../README.md#install) · [Zed setup](../ports/zed) · [Build with Sprout](SPROUT.md)

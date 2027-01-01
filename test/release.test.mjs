@@ -28,6 +28,23 @@ test('Published ports have distinct packages, previews and working documentation
     execFileSync(process.execPath,[join(ROOT,script),'--check'])
   }
 })
+test('Every app has an equally visible setup guide, download and sample',()=>{
+  const home=text('README.md')
+  const index=text('ports/README.md')
+  const intro=home.split('<!-- end intro -->')[0]
+  const editors=home.split('<!-- apps -->')[1].split('Terminal and shell')[0]
+  assert.match(editors, /href="ports\/vscode"[\s\S]*href="ports\/zed"[\s\S]*href="ports\/neovim"/)
+  for(const {id,name,asset,status} of published()){
+    assert.ok(intro.includes('href="ports/'+id+'">'+name+'</a>'),name)
+    for(const [doc,prefix] of [[home,'ports/'],[index,'']]){
+      const rows=doc.split('<!-- apps -->')[1].split('<!-- end apps -->')[0].split('</tr>')
+      const row=rows.find(r=>r.includes('href="'+prefix+id+'"'))
+      assert.ok(row?.includes(download+asset),name+' download')
+      assert.equal(row.includes('<sup>*</sup>'),status==='preview',name+' status')
+    }
+    assert.ok(home.includes('(ports/'+id+'/preview.svg)'),name+' sample')
+  }
+})
 test('Release creation is deterministic and refuses a non-release ref',()=>{
   assert.deepEqual(assets(),assets())
   assert.throws(()=>metadata('../iterm2'),/Invalid port ID/)

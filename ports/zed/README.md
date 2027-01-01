@@ -11,7 +11,20 @@
 3. Select the **silkleaf-theme** folder, even if `extension.toml` is greyed out. If you opened `themes`, go up one level.
 4. Run **theme selector: toggle** and search for `Silkleaf`. Select **Glow**, **Blush** or **Hush**.
 
-To switch, reopen the theme selector. [Compare the three TSX samples and their colors](../../docs/PALETTE.md#zed-colors).
+To switch, reopen the theme selector.
+
+<details>
+<summary><strong>Compare the same TSX code in all three themes</strong></summary>
+
+<p align="center">
+  <img width="32%" src="../../docs/grove/glow.svg" alt="Glow · Light sky, ink and terracotta in TSX">
+  <img width="32%" src="../../docs/grove/blush.svg" alt="Blush · Bamboo green, honey and Rose Clay in TSX">
+  <img width="32%" src="../../docs/grove/hush.svg" alt="Hush · Deep green, moonlight and firefly yellow in TSX">
+</p>
+
+Watch the `<Bamboo>` tag change from terracotta in **Glow** to Rose Clay in **Blush** and warm copper in **Hush**. [Explore the Zed colors](../../docs/PALETTE.md#zed-colors).
+
+</details>
 
 <details>
 <summary>Prefer a single JSON file?</summary>

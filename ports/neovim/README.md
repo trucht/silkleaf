@@ -1,13 +1,15 @@
 # Silkleaf for Neovim
 
-[Download the ZIP](https://github.com/trucht/silkleaf/releases/latest/download/Silkleaf-Neovim.zip) · Preview · Neovim 0.10 or later
+[Download Silkleaf for Neovim](https://github.com/trucht/silkleaf/releases/latest/download/Silkleaf-Neovim.zip) · Neovim 0.10 or later
+
+This early version includes three color schemes. You can install them now without a plugin manager.
 
 ![Lua syntax in Glow, Blush and Hush for Neovim](preview.svg)
 
 ## Install
 
 1. Unzip the archive and open its `colors/` folder.
-2. Copy the three Lua files to the `colors/` folder in your Neovim configuration. On macOS and Linux this is usually `~/.config/nvim/colors/`. Create it if needed.
+2. Copy the three `.lua` files to the `colors/` folder in your Neovim configuration. On macOS and Linux this is usually `~/.config/nvim/colors/`. Create it if needed.
 3. In Neovim, run `:set termguicolors` and then `:colorscheme silkleaf-glow`.
 
 Use `:colorscheme silkleaf-blush` for afternoon shade or `:colorscheme silkleaf-hush` for moonlight.
