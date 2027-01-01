@@ -14,8 +14,13 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: ${{ matrix.node }}
-      - run: npm run build
-      - run: npm test
-      - run: npm run check
-      - run: npm run pack:mac
-      - run: python3 test/native.py
+      - run: npm run release:check
+      - run: npm run release:publish -- --dry-run
+      - name: Check tmux styles
+        if: runner.os == 'Linux' && matrix.node == 24
+        run: |
+          if ! command -v tmux >/dev/null; then
+            sudo apt-get update
+            sudo apt-get install -y tmux
+          fi
+          sh test/tmux.sh

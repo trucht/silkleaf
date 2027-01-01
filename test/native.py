@@ -30,7 +30,8 @@ with ZipFile(root / "release" / (bundle + ".zip")) as archive:
     zed = json.loads(read("Zed/silkleaf.json"))
     assert len(zed["themes"]) == 3
     assert read("Silkleaf-Preview.html") == (root / "dist/Silkleaf-Preview.html").read_bytes()
-    vsix_name = package["silkleaf"]["extension"] + "-" + version + ".vsix"
+    code_version = json.loads((root / "ports/vscode/manifest.json").read_text())["version"]
+    vsix_name = package["silkleaf"]["extension"] + "-" + code_version + ".vsix"
     with ZipFile(BytesIO(read("VS Code/" + vsix_name))) as vsix:
         assert vsix.testzip() is None
         manifest = ET.fromstring(vsix.read("extension.vsixmanifest"))
@@ -38,7 +39,7 @@ with ZipFile(root / "release" / (bundle + ".zip")) as archive:
         ext = json.loads(vsix.read("extension/package.json"))
         identity = manifest.find(".//{*}Identity").attrib
         assert identity["Id"] == ext["name"] and identity["Publisher"] == ext["publisher"]
-        assert identity["Version"] == ext["version"] == version
+        assert identity["Version"] == ext["version"] == code_version
         assert len(ext["contributes"]["themes"]) == 3
         for index, variant in enumerate(["glow", "blush", "hush"]):
             name = "Silkleaf " + variant.title()

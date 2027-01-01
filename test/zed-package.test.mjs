@@ -1,7 +1,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import {config,text} from '../src/common.mjs'
-import {archiveName,directory,syncZed} from '../src/zed-package.mjs'
+import {text} from '../src/common.mjs'
+import {archiveName,zedVersion,directory,syncZed} from '../src/zed-package.mjs'
 import {contrast} from '../src/tokens.mjs'
 
 test('Tracked Zed theme matches Sprout and has the three variants in order',()=>{
@@ -47,9 +47,9 @@ test('Zed constants and booleans match JSX components without changing numbers o
 })
 test('Zed manifest and MIT license are scoped to the standalone extension',()=>{
   const manifest=text(directory+'/extension.toml')
-  assert.match(config.zedVersion,/^\d+\.\d+\.\d+$/)
-  assert.ok(manifest.includes('version = "'+config.zedVersion+'"'))
-  assert.equal(archiveName,'Silkleaf-Zed-'+config.zedVersion+'.zip')
+  assert.match(zedVersion,/^\d+\.\d+\.\d+$/)
+  assert.ok(manifest.includes('version = "'+zedVersion+'"'))
+  assert.equal(archiveName,'Silkleaf-Zed-'+zedVersion+'.zip')
   assert.match(manifest,/^id = "silkleaf-theme"$/m)
   assert.match(manifest,/^schema_version = 1$/m)
   assert.match(text(directory+'/LICENSE'),/^MIT License\n/)

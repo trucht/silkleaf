@@ -51,10 +51,17 @@ A registered port has a lowercase, hyphenated directory name and exactly one `th
 
 1. Run `npm run build`, `npm test`, `npm run check` and `npm run pack:mac`. Optional additional check with Python 3.9 or later, `python3 test/native.py`.
 2. Review all three variants in the target application using a disposable profile. Check search, selection, current line, menus, diffs and error indicators. Compare `examples/grove.ts` and `sh examples/ansi.sh` where supported.
-3. Include application and OS versions, known limitations and an install or removal note. Add format-specific checks for native files. The four community templates are examples. Their native applications are outside the primary Mac bundle.
+3. Include application and OS versions, known limitations and an install or removal note. Add format-specific checks for native files. Preview ports ship individually and in the full collection.
 4. For an intentional palette revision, inspect every changed role, its aliases and contrast before updating the approved fingerprints in `test/sprout.test.mjs`. Port contributions should leave those fingerprints unchanged.
 
-## Explore the example ports
+## Publish a port
+
+1. Set the display name and independent version in `ports/<id>/manifest.json`. Keep `format` set to `files` for plain templates. An optional lowercase `folder` puts the three files under a directory in the ZIP.
+2. Replace the draft README with installation, switching and removal instructions. Include a link to the asset and `![Color preview](preview.svg)`. Add a sample in [the gallery generator](docs/ports.mjs) if the default palette sample does not reflect the application.
+3. Test all three variants. Change `status` to `preview` for early adopters or `available` for a supported port. Run `npm run sync:docs` to generate its preview and the download table.
+4. Run `npm run release:check` before submitting. The [release guide](docs/RELEASING.md) explains how new versions reach GitHub.
+
+## Explore the preview ports
 
 Run these commands from the project directory after a full build. Choose a terminal profile with the same variant and true-color support.
 

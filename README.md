@@ -4,7 +4,7 @@
 
 <p align="center">
   <em>A bamboo grove at three times of day.</em><br>
-  Color themes for VS Code, Zed and iTerm2 on macOS.
+  Color themes for editors, terminals and shell prompts.
 </p>
 
 <p align="center">
@@ -27,15 +27,27 @@ Watch the `<Bamboo>` tag change from terracotta in **Glow** to Rose Clay in **Bl
 
 ## Install
 
-| App | Download | On your Mac |
-| --- | --- | --- |
-| [VS Code](docs/INSTALL.md#vs-code) | [VSIX 0.9.0](https://github.com/trucht/silkleaf/releases/download/v0.9.0/silkleaf-0.9.0.vsix) | Run **Extensions: Install from VSIX…**, then press **⌘K ⌘T** and search for **Silkleaf**. |
-| [Zed](docs/INSTALL.md#zed) | [Extension 0.9.1](https://github.com/trucht/silkleaf/releases/download/zed-v0.9.1/Silkleaf-Zed-0.9.1.zip) | Unzip, run **zed: install dev extension** and select the `silkleaf-theme` folder. Open the theme selector and search for **Silkleaf**. |
-| [iTerm2](docs/INSTALL.md#iterm2) | [Mac bundle 0.9.0](https://github.com/trucht/silkleaf/releases/download/v0.9.0/Silkleaf-Mac-0.9.0.zip) | Import the three `.itermcolors` files under **Settings → Profiles → Colors → Color Presets**. |
+Choose your app to see its setup guide, or download the package directly. Each includes Glow, Blush and Hush. No build tools are required.
 
-The [Mac bundle](https://github.com/trucht/silkleaf/releases/tag/v0.9.0) includes themes for all three apps, examples and an offline guide. It ships with an earlier Zed theme. For the colors shown above, use the [standalone Zed release](https://github.com/trucht/silkleaf/releases/tag/zed-v0.9.1).
+<!-- ports -->
 
-[Installation and updates](docs/INSTALL.md) · [Report an issue](https://github.com/trucht/silkleaf/issues/new)
+| App and install guide | Download | Version | Status |
+| --- | --- | --- | --- |
+| [VS Code](ports/vscode) | [VSIX](https://github.com/trucht/silkleaf/releases/latest/download/silkleaf.vsix) | 0.9.1 | Available |
+| [Zed](ports/zed) | [Extension ZIP](https://github.com/trucht/silkleaf/releases/latest/download/Silkleaf-Zed.zip) | 0.9.1 | Available |
+| [iTerm2](ports/iterm2) | [Presets ZIP](https://github.com/trucht/silkleaf/releases/latest/download/Silkleaf-iTerm2.zip) | 0.9.0 | Available |
+| [fzf](ports/fzf) | [ZIP](https://github.com/trucht/silkleaf/releases/latest/download/Silkleaf-fzf.zip) | 0.1.0 | Preview |
+| [Neovim](ports/neovim) | [ZIP](https://github.com/trucht/silkleaf/releases/latest/download/Silkleaf-Neovim.zip) | 0.1.0 | Preview |
+| [Starship](ports/starship) | [ZIP](https://github.com/trucht/silkleaf/releases/latest/download/Silkleaf-Starship.zip) | 0.1.0 | Preview |
+| [tmux](ports/tmux) | [ZIP](https://github.com/trucht/silkleaf/releases/latest/download/Silkleaf-tmux.zip) | 0.1.0 | Preview |
+
+<!-- end ports -->
+
+**Just iTerm2?** Unzip the presets, then open **Settings → Profiles → Colors → Color Presets → Import…** and choose the `.itermcolors` file you want.
+
+[Download all apps](https://github.com/trucht/silkleaf/releases/latest/download/Silkleaf-All.zip) · [Mac bundle for VS Code, Zed and iTerm2](https://github.com/trucht/silkleaf/releases/latest/download/Silkleaf-Mac.zip) · [Release notes and checksums](https://github.com/trucht/silkleaf/releases/latest)
+
+Preview ports are ready to try and may change as we test them in more setups. [Report an issue](https://github.com/trucht/silkleaf/issues/new) if a color looks off.
 
 ## Palette
 
@@ -60,7 +72,7 @@ In Zed, JSX components, constants and booleans share one color. Props use the le
 
 <!-- end zed-colors -->
 
-[Shared design tokens](tokens/silkleaf.tokens.json) · [Zed overrides](ports/zed/tokens.json) · [Offline palette for Mac 0.9.0](https://github.com/trucht/silkleaf/releases/download/v0.9.0/Silkleaf-Preview.html)
+[Shared design tokens](tokens/silkleaf.tokens.json) · [Zed overrides](ports/zed/tokens.json) · [Offline palette](https://github.com/trucht/silkleaf/releases/latest/download/Silkleaf-Preview.html)
 
 ## Build with Sprout
 
@@ -73,7 +85,7 @@ npm test
 node bin/sprout.mjs pack
 ```
 
-Open `dist/Silkleaf-Preview.html` to explore the shared palette. The Mac bundle is in `release/`.
+Open `dist/Silkleaf-Preview.html` to explore the shared palette. The Mac bundle is in `release/`. For one app, run `node bin/sprout.mjs pack iterm2`. See the [release guide](docs/RELEASING.md) for the complete collection.
 
 <details>
 <summary>Sprout commands and generated files</summary>
@@ -90,6 +102,8 @@ Run commands from this directory with `node bin/sprout.mjs` or `./bin/sprout.mjs
 | `check` | Compare generated files byte for byte and test role mappings and contrast |
 | `check vscode` | Verify a single port without writing files |
 | `pack` | Rebuild and create a versioned local Mac ZIP |
+| `pack <port>` | Build just one app package |
+| `pack all` | Prepare all published ports, bundles and checksums |
 | `preview` | Write the gallery without building other files |
 | `add my-app json` | Create a new port template. Existing folders are protected |
 | `render my-theme.conf` | Render an external template into `dist/custom/` |
@@ -104,7 +118,7 @@ The main tasks are available as `npm run build`, `npm run check` and `npm run pa
 | `vscode/` | Local VSIX and unpacked extension with three themes, TextMate rules, semantic tokens and terminal colors |
 | `zed/` | One theme family in `silkleaf.json` |
 | `iterm2/` | Three sRGB color presets for macOS |
-| `neovim/`, `fzf/`, `tmux/`, `starship/` | Existing community examples, three variants each |
+| `neovim/`, `fzf/`, `tmux/`, `starship/` | Preview ports, three variants each |
 | `palette/` | English design tokens, resolved roles, legacy palette, CSS variables and a contrast report |
 
 To style a web preview, include `dist/palette/silkleaf.css`, add `data-silkleaf="hush"` to a parent element and reference `var(--silkleaf-background-base)` or `var(--silkleaf-syntax-keyword)`.
@@ -116,7 +130,7 @@ To style a web preview, include `dist/palette/silkleaf.css`, add `data-silkleaf=
 
 ### Zed extension
 
-Zed uses [port-specific colors](ports/zed/tokens.json) for panels, selections, active lines and Blush syntax. Its release version lives in `silkleaf.zedVersion` in `package.json`. After editing the Zed template, colors or version, run `npm run sync:zed` and then `node docs/grove/sync.mjs` to refresh the README examples and palette. Verify the result with `npm test` and `node docs/grove/sync.mjs --check`. Commit the updated package and documentation together. Run `npm run pack:zed` to create the standalone archive.
+Zed uses [port-specific colors](ports/zed/tokens.json) for panels, selections, active lines and Blush syntax. Its release version lives in [the port manifest](ports/zed/manifest.json). After editing the Zed template, colors or version, run `npm run sync:zed` and then `npm run sync:docs` to refresh the README examples and palette. Verify the result with `npm test` and `npm run check:docs`. Commit the updated package and documentation together. Run `npm run pack:zed` to create the standalone archive.
 
 ### Color contract
 

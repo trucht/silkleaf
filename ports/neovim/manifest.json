@@ -1,0 +1,7 @@
+{
+  "name": "Neovim",
+  "version": "0.1.0",
+  "status": "preview",
+  "format": "files",
+  "folder": "colors"
+}

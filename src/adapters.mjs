@@ -1,22 +1,17 @@
 import fs from 'node:fs'
-import {join} from 'node:path'
-import {ROOT,ensure,read,text,config,pkg,xml,json,validID,pathFor} from './common.mjs'
+import {ensure,read,text,config,xml,json,validID,pathFor} from './common.mjs'
 import {zip} from './archive.mjs'
 import {ANSI,render,rgb,isHex} from './tokens.mjs'
-
-export const primary=['vscode','zed','iterm2']
-export const vsixName=config.extension+'-'+pkg.version+'.vsix'
-export function ports(){
-  const extra=fs.readdirSync(join(ROOT,'ports'),{withFileTypes:true})
-    .filter(e=>e.isDirectory()&&validID(e.name)&&!primary.includes(e.name)).map(e=>e.name).sort()
-  return [...primary,...extra]
-}
+import {primary,ports,metadata} from './ports.mjs'
+export {primary,ports}
+const codeVersion=metadata('vscode').version
+export const vsixName=config.extension+'-'+codeVersion+'.vsix'
 
 function vsix(extension,entries){
   const manifest=`<?xml version="1.0" encoding="utf-8"?>
 <PackageManifest Version="2.0.0" xmlns="http://schemas.microsoft.com/developer/vsx-schema/2011">
   <Metadata>
-    <Identity Language="en-US" Id="${xml(extension.name)}" Version="${pkg.version}" Publisher="${xml(extension.publisher)}" />
+    <Identity Language="en-US" Id="${xml(extension.name)}" Version="${codeVersion}" Publisher="${xml(extension.publisher)}" />
     <DisplayName>Silkleaf</DisplayName>
     <Description xml:space="preserve">${xml(extension.description)}</Description>
     <Categories>Themes</Categories>
@@ -107,6 +102,7 @@ function validate(port,v,d){
 
 export function compile(port,modes){
   ensure(validID(port)&&ports().includes(port),'Unknown port: '+port)
+  const {format}=metadata(port)
   const folder=pathFor('ports',port)
   const files=fs.readdirSync(folder).filter(f=>/^theme\.[a-zA-Z0-9][a-zA-Z0-9._-]*$/.test(f))
   ensure(files.length===1,'Expected one theme.<extension> in ports/'+port)
@@ -127,7 +123,7 @@ export function compile(port,modes){
       mode={...v,colors}
     }
     const body=render(tpl,mode)
-    if(!primary.includes(port)){
+    if(format==='files'){
       if(files[0].endsWith('.json'))JSON.parse(body)
       output.set('silkleaf-'+v.id+files[0].slice(5),body)
       continue
@@ -143,7 +139,7 @@ export function compile(port,modes){
   }
   if(port==='vscode'){
     ensure(validID(config.publisher)&&validID(config.extension),'Invalid VS Code publisher or extension ID')
-    const extension={name:config.extension,displayName:'Silkleaf',version:pkg.version,publisher:config.publisher,
+    const extension={name:config.extension,displayName:'Silkleaf',version:codeVersion,publisher:config.publisher,
       description:'A bamboo grove from morning to moonlight. Includes Glow, Blush and Hush.',
       engines:{vscode:config.vscode},categories:['Themes'],keywords:['silkleaf','bamboo','theme','light','dark'],
       repository:{type:'git',url:'https://github.com/trucht/silkleaf.git'},

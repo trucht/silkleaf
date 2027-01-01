@@ -2,7 +2,8 @@
 import {join} from 'node:path'
 import {pkg,ROOT,writeSet,ensure} from '../src/common.mjs'
 import {build,pack,scaffold,previewName} from '../src/builder.mjs'
-import {primary,ports} from '../src/adapters.mjs'
+import {ports,metadata} from '../src/ports.mjs'
+import {packPort,packAll} from '../src/release.mjs'
 import {palette,contrastReport,render} from '../src/tokens.mjs'
 import {preview} from '../src/preview.mjs'
 import {readFileSync} from 'node:fs'
@@ -16,7 +17,7 @@ Usage   node bin/sprout.mjs <command>
   build [port]            Build all files or only one port
   check [port]            Check contrast, mappings and output freshness
   preview                 Write a standalone HTML gallery
-  pack                    Build and package the Mac themes for local use
+  pack [port|all]         Package the Mac bundle (default), one port or the full release
   add <port> <ext>        Start a new template in ports/<port>/
   render <file>           Render a local template in dist/custom/
   --version               Print the version
@@ -28,7 +29,7 @@ Outputs    dist/ and release/ inside this project`
 const [cmd='--help',...args]=process.argv.slice(2)
 try{
   const limits=new Map([['--help',0],['-h',0],['--version',0],['-v',0],['list',0],['build',1],
-    ['check',1],['pack',0],['preview',0],['add',2],['render',1]])
+    ['check',1],['pack',1],['preview',0],['add',2],['render',1]])
   ensure(limits.has(cmd),'Unknown command: '+cmd)
   ensure(args.length<=limits.get(cmd),'Too many arguments for '+cmd)
   const [id,ext]=args
@@ -36,7 +37,10 @@ try{
     case '--help':case '-h':console.log(help);break
     case '--version':case '-v':console.log(pkg.version);break
     case 'list':
-      for(const name of ports())console.log(name.padEnd(16),primary.includes(name)?'Mac bundle':'Template')
+      for(const name of ports()){
+        const p=metadata(name)
+        console.log(name.padEnd(16),p.version,p.status,p.format)
+      }
       break
     case 'build':case 'check':{
       if(id!==undefined)ensure(ports().includes(id),'Unknown port: '+id)
@@ -45,7 +49,11 @@ try{
       console.log(verify?'Verified':'Built',files.size,'files ·',checks,'contrast checks passed ·',join(ROOT,'dist',id||''))
       break
     }
-    case 'pack':console.log('Created',pack());break
+    case 'pack':{
+      const dest=!id?pack():id==='all'?packAll():packPort(id)
+      console.log('Created',dest)
+      break
+    }
     case 'preview':{
       const modes=palette()
       contrastReport(modes)

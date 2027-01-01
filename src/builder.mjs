@@ -63,7 +63,7 @@ export function pack(){
 }
 
 export function scaffold(id,ext){
-  ensure(validID(id)&&!primary.includes(id),'Use a new lowercase port name with optional hyphens.')
+  ensure(validID(id)&&id!=='all'&&!primary.includes(id),'Use a new lowercase port name with optional hyphens.')
   ensure(/^[a-z0-9][a-z0-9_-]*$/.test(ext??''),'Use a file extension without a leading dot.')
   const dir=pathFor('ports',id)
   ensure(!fs.existsSync(dir),'Port already exists: '+id)
@@ -73,5 +73,7 @@ export function scaffold(id,ext){
   fs.mkdirSync(dir)
   const filename=join(dir,'theme.'+ext)
   fs.writeFileSync(filename,content,{flag:'wx'})
+  fs.writeFileSync(join(dir,'manifest.json'),json({name:id,version:'0.1.0',status:'draft',format:'files'}))
+  fs.writeFileSync(join(dir,'README.md'),'# Silkleaf for '+id+'\n\nDescribe how to install, test and remove the three variants.\n')
   return filename
 }

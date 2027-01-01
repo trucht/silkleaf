@@ -2,7 +2,7 @@ import {read,xml,pkg,text,ensure} from './common.mjs'
 import {ANSI} from './tokens.mjs'
 
 function image(asset){
-  return 'data:image/png;base64,'+read('assets/'+asset+'.png').toString('base64')
+  return 'data:image/png;base64,'+read((asset.endsWith('-bamboo')?'assets/':'docs/grove/')+asset+'.png').toString('base64')
 }
 
 function editor(c){

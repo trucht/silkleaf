@@ -1,24 +1,32 @@
 {
   "name": "silkleaf-sprout",
-  "version": "0.9.0",
+  "version": "0.9.1",
   "description": "Build three Silkleaf color themes from one set of design tokens.",
   "type": "module",
   "private": true,
-  "engines": { "node": ">=22.2.0" },
-  "bin": { "sprout": "bin/sprout.mjs" },
+  "engines": {
+    "node": ">=22.2.0"
+  },
+  "bin": {
+    "sprout": "bin/sprout.mjs"
+  },
   "scripts": {
     "build": "node bin/sprout.mjs build",
     "check": "node bin/sprout.mjs check",
     "test": "node --test test/*.test.mjs",
     "sync:zed": "node bin/zed.mjs sync",
     "pack:zed": "node bin/zed.mjs pack",
-    "pack:mac": "node bin/sprout.mjs pack"
+    "pack:mac": "node bin/sprout.mjs pack",
+    "pack:all": "node bin/sprout.mjs pack all",
+    "sync:docs": "node docs/grove/sync.mjs && node docs/ports.mjs",
+    "check:docs": "node docs/grove/sync.mjs --check && node docs/ports.mjs --check",
+    "release:check": "npm run build && npm test && npm run check && npm run check:docs && npm run pack:mac && npm run pack:all && python3 test/native.py && python3 test/packages.py",
+    "release:publish": "node bin/publish.mjs"
   },
   "silkleaf": {
     "author": "Truc",
     "publisher": "trucht",
     "extension": "silkleaf",
-    "zedVersion": "0.9.1",
     "vscode": "^1.90.0"
   }
 }

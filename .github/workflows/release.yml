@@ -25,6 +25,14 @@ jobs:
           node-version: 24
       - run: npm run release:check
       - run: npm run release:publish -- --dry-run
+      - name: Check tmux styles
+        if: runner.os == 'Linux'
+        run: |
+          if ! command -v tmux >/dev/null; then
+            sudo apt-get update
+            sudo apt-get install -y tmux
+          fi
+          sh test/tmux.sh
 
   publish:
     if: github.repository == 'trucht/silkleaf'
