@@ -12,11 +12,17 @@ test('Published ports have distinct packages, previews and working documentation
   const body=notes()
   for(const {id,asset,version} of published()){
     assert.ok(items.get(asset)?.length,asset)
+    assert.ok(readme.includes('(ports/'+id+')') || readme.includes('href="ports/'+id+'"'),id+' needs a setup link')
     assert.ok(readme.includes(download+asset))
     assert.ok(text('ports/'+id+'/README.md').includes(download+asset))
     assert.ok(body.includes('/download/'+tag+'/'+asset))
     assert.ok(body.includes(version))
     assert.doesNotMatch(text('ports/'+id+'/preview.svg'),/undefined|\{\{/)
+  }
+  const iterm=text('ports/iterm2/README.md')
+  for(const variant of ['Glow','Blush','Hush']){
+    const file='Silkleaf%20'+variant+'.itermcolors'
+    assert.ok(iterm.includes('/ports/iterm2/presets/'+file+'"'),variant+' needs a preset link')
   }
   for(const script of ['docs/grove/sync.mjs','docs/ports.mjs']){
     execFileSync(process.execPath,[join(ROOT,script),'--check'])

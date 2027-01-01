@@ -2,6 +2,7 @@
 import {ensure,text,writeSet,xml} from '../src/common.mjs'
 import {palette,ANSI} from '../src/tokens.mjs'
 import {published} from '../src/ports.mjs'
+import {generate} from '../src/builder.mjs'
 import {download} from '../src/release.mjs'
 
 const modes=palette()
@@ -41,13 +42,40 @@ function card(id,{title,colors:c},i){
   return '<g transform="translate('+i*360+' 0)">'+heading+sample+'</g>'
 }
 const files=[]
-const rows=['| App and install guide | Download | Version | Status |','| --- | --- | --- | --- |']
 for(const p of ports){
   const svg='<svg xmlns="http://www.w3.org/2000/svg" width="1072" height="164" viewBox="0 0 1072 164" font-family="Menlo,Consolas,monospace" font-size="18">\n'+
     '<title>Silkleaf for '+xml(p.name)+' · Glow, Blush and Hush</title>\n'+modes.map((m,i)=>card(p.id,m,i)).join('\n')+'\n</svg>\n'
   files.push(['ports/'+p.id+'/preview.svg',svg])
-  const kind=p.format==='vsix'?'VSIX':p.id==='iterm2'?'Presets ZIP':p.id==='zed'?'Extension ZIP':'ZIP'
-  rows.push(`| [${p.name}](ports/${p.id}) | [${kind}](${download+p.asset}) | ${p.version} | ${p.status==='preview'?'Preview':'Available'} |`)
+}
+
+// Offer the same three presets as the ZIP, without a second set of source colors.
+for(const [path,data] of generate('iterm2').files){
+  files.push(['ports/iterm2/presets/'+path.slice('iterm2/'.length),data])
+}
+
+// Keep the main guides one click from the grove. Drafts never enter published().
+const guide=p=>'['+p.name+'](ports/'+p.id+')'
+const labels={vsix:'Download VSIX',zed:'Extension ZIP',itermcolors:'Presets ZIP'}
+const available=ports.filter(p=>p.status==='available')
+const preview=ports.filter(p=>p.status==='preview')
+const rows=[]
+// Use short rows so additional ports don't stretch the table on small screens.
+for(let i=0;i<available.length;i+=3){
+  const group=available.slice(i,i+3)
+  if(i)rows.push('')
+  rows.push('<table>','  <tr>')
+  for(const p of group){
+    rows.push('    <td width="320" align="center" valign="top">',
+      '      <strong><a href="ports/'+p.id+'">'+xml(p.name)+'</a></strong><br>',
+      '      <a href="'+download+p.asset+'">'+(labels[p.format]||'ZIP')+'</a>',
+      '    </td>')
+  }
+  rows.push('  </tr>','</table>')
+}
+if(preview.length){
+  if(rows.length)rows.push('')
+  const links=preview.map(p=>guide(p)+' ([ZIP]('+download+p.asset+'))')
+  rows.push('**In preview** &nbsp; '+links.join(' · '))
 }
 const readme=text('README.md')
 const section=/<!-- ports -->[\s\S]+?<!-- end ports -->/

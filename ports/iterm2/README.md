@@ -1,14 +1,39 @@
 # Silkleaf for iTerm2
 
-[Download for iTerm2](https://github.com/trucht/silkleaf/releases/latest/download/Silkleaf-iTerm2.zip) · Glow, Blush and Hush
+Choose a single preset below or [download all three in one ZIP](https://github.com/trucht/silkleaf/releases/latest/download/Silkleaf-iTerm2.zip).
 
-![Silkleaf iTerm2 color preview](preview.svg)
+![iTerm2 foreground and both rows of ANSI colors for Glow, Blush and Hush](preview.svg)
+
+<table>
+  <tr>
+    <td width="320" align="center" valign="top">
+      <strong><a href="https://github.com/trucht/silkleaf/raw/refs/heads/main/ports/iterm2/presets/Silkleaf%20Glow.itermcolors">Download Glow</a></strong><br>
+      <sub>Morning mist</sub>
+    </td>
+    <td width="320" align="center" valign="top">
+      <strong><a href="https://github.com/trucht/silkleaf/raw/refs/heads/main/ports/iterm2/presets/Silkleaf%20Blush.itermcolors">Download Blush</a></strong><br>
+      <sub>Afternoon sun</sub>
+    </td>
+    <td width="320" align="center" valign="top">
+      <strong><a href="https://github.com/trucht/silkleaf/raw/refs/heads/main/ports/iterm2/presets/Silkleaf%20Hush.itermcolors">Download Hush</a></strong><br>
+      <sub>Moonlight and fireflies</sub>
+    </td>
+  </tr>
+</table>
 
 ## Import a preset
 
-1. Unzip the download. Each `.itermcolors` file is a complete preset. You can import just one.
-2. In **Settings → Profiles**, select your profile. Duplicate it first if you want to keep a copy.
-3. Open **Colors → Color Presets → Import…** and choose the Glow, Blush or Hush file.
-4. Open **Color Presets** again and select that preset. Try a new tab with the profile.
+1. If you downloaded the ZIP, unzip it first. If a single preset opens as text, save it with the `.itermcolors` extension.
+2. Open **Settings → Profiles** in iTerm2 and select your profile. Duplicate it first if you want to keep a copy.
+3. Choose **Colors → Color Presets → Import…** and select the `.itermcolors` file.
+4. Open **Color Presets** again and select the imported preset. Try it in a new tab with that profile.
 
-Each file contains 16 ANSI colors and 10 interface colors. Your font, shell and key bindings stay the same. To undo, choose your previous preset. You can remove individual imported presets in the preset manager.
+Each preset includes 16 ANSI colors and 10 interface colors. Your font, shell and key bindings stay the same.
+
+## Switch or remove
+
+Choose another preset from **Color Presets** to switch back. Use the preset manager to delete any Silkleaf presets you no longer need.
+
+---
+
+[All apps](https://github.com/trucht/silkleaf#install) · [Palette](https://github.com/trucht/silkleaf/blob/main/docs/PALETTE.md) · [Report an issue](https://github.com/trucht/silkleaf/issues/new)

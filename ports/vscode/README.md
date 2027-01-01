@@ -1,24 +1,26 @@
-# Silkleaf
+# Silkleaf for VS Code
 
-One bamboo grove at three times of day. Choose **Glow** for a light workspace, **Blush** for softer afternoon shadows or **Hush** for deep green nights.
+[Download the VSIX](https://github.com/trucht/silkleaf/releases/latest/download/silkleaf.vsix) · VS Code 1.90 or later · All three themes
 
-![Silkleaf VS Code syntax colors](https://raw.githubusercontent.com/trucht/silkleaf/main/ports/vscode/preview.svg)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/trucht/silkleaf/main/docs/grove/glow.png" width="32%" alt="Glow · Morning mist">
+  <img src="https://raw.githubusercontent.com/trucht/silkleaf/main/docs/grove/blush.png" width="32%" alt="Blush · Afternoon sun">
+  <img src="https://raw.githubusercontent.com/trucht/silkleaf/main/docs/grove/hush.png" width="32%" alt="Hush · Moonlight and fireflies">
+</p>
 
-## Choose your theme
+Choose **Glow** for a light workspace, **Blush** for afternoon shade or **Hush** for deep green nights. [Compare the syntax colors](https://github.com/trucht/silkleaf/blob/main/ports/vscode/preview.svg).
 
-1. [Download the VSIX](https://github.com/trucht/silkleaf/releases/latest/download/silkleaf.vsix) and run **Extensions: Install from VSIX…**. Choose the downloaded file.
-2. Open **Preferences: Color Theme** with **⌘K ⌘T** on macOS or **Ctrl+K Ctrl+T** on Windows and Linux.
-3. Search for **Silkleaf** and select a variant.
+## Install
 
-| Color theme | Palette | Base |
-| --- | --- | --- |
-| Silkleaf Glow | Morning sky, ink and terracotta | `#F4FAFF` |
-| Silkleaf Blush | Sunlit bamboo and honey | `#445A4E` |
-| Silkleaf Hush | Moonlight and fireflies | `#122021` |
+1. Open the Command Palette with **⇧⌘P** on macOS or **Ctrl+Shift+P** on Windows and Linux.
+2. Run **Extensions: Install from VSIX…** and select `silkleaf.vsix`.
+3. Run **Preferences: Color Theme**, search for `Silkleaf` and pick a theme.
+
+To switch later, press **⌘K**, then **⌘T** on macOS, or **Ctrl+K**, then **Ctrl+T** on Windows and Linux.
 
 ## Follow the system appearance
 
-To switch automatically between morning and night, add these settings to your existing VS Code settings.
+Merge these settings into `settings.json` to switch from Glow to Hush when your system switches to dark mode. For softer shadows, use `Silkleaf Blush` as the dark theme.
 
 ```json
 {
@@ -28,8 +30,17 @@ To switch automatically between morning and night, add these settings to your ex
 }
 ```
 
-All three themes include editor and workbench colors, semantic highlighting, TextMate scopes, Git changes and the 16 ANSI terminal colors. Your language service controls which identifiers are classified as constants, parameters and variables.
+<details>
+<summary>Why might colors look different?</summary>
 
-To remove Silkleaf, select a different theme and uninstall `trucht.silkleaf` from Extensions. The extension contributes static color themes only, with no executable code, telemetry or settings changes.
+Silkleaf includes workbench colors, TextMate rules, semantic highlighting and 16 ANSI terminal colors. Your language service decides which symbols are parameters, variables and constants. Check for custom overrides in `workbench.colorCustomizations`, `editor.tokenColorCustomizations` and `editor.semanticTokenColorCustomizations`.
 
-[Zed and iTerm2](https://github.com/trucht/silkleaf/releases) · [Color tokens and Sprout](https://github.com/trucht/silkleaf) · [Report an issue](https://github.com/trucht/silkleaf/issues)
+</details>
+
+## Remove
+
+Select another theme and uninstall `trucht.silkleaf` from Extensions. If you enabled automatic switching, restore your previous preferences. The extension contains static themes and artwork only.
+
+---
+
+[All apps](https://github.com/trucht/silkleaf#install) · [Palette](https://github.com/trucht/silkleaf/blob/main/docs/PALETTE.md) · [Report an issue](https://github.com/trucht/silkleaf/issues/new)

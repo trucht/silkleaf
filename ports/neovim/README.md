@@ -1,18 +1,30 @@
 # Silkleaf for Neovim
 
-[Download for Neovim](https://github.com/trucht/silkleaf/releases/latest/download/Silkleaf-Neovim.zip) · Glow, Blush and Hush · Preview
+[Download the ZIP](https://github.com/trucht/silkleaf/releases/latest/download/Silkleaf-Neovim.zip) · Preview · Neovim 0.10 or later
 
-![Silkleaf Neovim color preview](preview.svg)
+![Lua syntax in Glow, Blush and Hush for Neovim](preview.svg)
 
 ## Install
 
-Unzip the archive. Copy the three Lua files from `colors/` to the `colors/` directory inside your Neovim configuration. For the default macOS or Linux configuration this is `~/.config/nvim/colors/`. Create that folder if needed.
+1. Unzip the archive and open its `colors/` folder.
+2. Copy the three Lua files to the `colors/` folder in your Neovim configuration. On macOS and Linux this is usually `~/.config/nvim/colors/`. Create it if needed.
+3. In Neovim, run `:set termguicolors` and then `:colorscheme silkleaf-glow`.
 
-In Neovim 0.10 or later, try `:colorscheme silkleaf-glow`. Use `silkleaf-blush` or `silkleaf-hush` for the dark variants. To keep the theme, add this to `init.lua` after any other theme setup.
+Use `:colorscheme silkleaf-blush` for afternoon shade or `:colorscheme silkleaf-hush` for moonlight.
+
+## Keep your choice
+
+Add these lines to `init.lua` after any other theme setup. Change the name to your preferred variant.
 
 ```lua
 vim.opt.termguicolors = true
-vim.cmd.colorscheme("silkleaf-hush")
+vim.cmd.colorscheme("silkleaf-glow")
 ```
 
-To undo, restore your previous colorscheme and remove the copied files.
+## Remove
+
+Restore your previous colorscheme in `init.lua` and delete only the three Silkleaf files you copied. Restart Neovim.
+
+---
+
+[All apps](https://github.com/trucht/silkleaf#install) · [Palette](https://github.com/trucht/silkleaf/blob/main/docs/PALETTE.md) · [Report an issue](https://github.com/trucht/silkleaf/issues/new)

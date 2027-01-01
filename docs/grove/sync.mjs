@@ -1,7 +1,7 @@
 import { text, writeSet, xml } from '../../src/common.mjs'
 import { directory } from '../../src/zed-package.mjs'
 
-// Render the README's TSX example and HEX table from the shipped Zed theme.
+// Render the TSX examples and the palette guide's HEX table from the shipped Zed theme.
 const { themes } = JSON.parse(text(directory + '/themes/silkleaf.json'))
 const roles = ['keyword', 'function', 'type', 'tag.component.jsx', 'attribute.jsx', 'number', 'string']
 
@@ -53,10 +53,11 @@ const table = rows.map(([label, role]) => {
   })
   return '| ' + [label, ...cells].join(' | ') + ' |'
 }).join('\n')
-const readme = text('README.md')
+const palettePath = 'docs/PALETTE.md'
+const readme = text(palettePath)
 const body = /(?<=<!-- zed-colors -->\n)[\s\S]*?(?=\n<!-- end zed-colors -->)/
-if (!body.test(readme)) throw new Error('Missing README palette markers')
+if (!body.test(readme)) throw new Error('Missing Zed palette markers')
 const header = '| Role | ' + themes.map(t => t.name.replace(/^Silkleaf /, '')).join(' | ') + ' |\n| --- | --- | --- | --- |'
 const files = themes.map(theme => ['docs/grove/' + theme.name.split(' ')[1].toLowerCase() + '.svg', preview(theme)])
-files.push(['README.md', readme.replace(body, '\n' + header + '\n' + table + '\n')])
+files.push([palettePath, readme.replace(body, '\n' + header + '\n' + table + '\n')])
 writeSet('.', files, process.argv.includes('--check'))

@@ -1,17 +1,33 @@
 # Silkleaf for Zed
 
-[Download for Zed](https://github.com/trucht/silkleaf/releases/latest/download/Silkleaf-Zed.zip) · Glow, Blush and Hush
+[Download the extension ZIP](https://github.com/trucht/silkleaf/releases/latest/download/Silkleaf-Zed.zip) · Glow, Blush and Hush
 
-![Silkleaf Zed color preview](preview.svg)
+![Zed syntax in Glow, Blush and Hush, with the Bamboo tag in terracotta, rose clay and copper](preview.svg)
 
-## Install the development extension
+## Install
 
-1. Unzip the download and keep the `silkleaf-theme` folder in a permanent location.
-2. In Zed, open the command palette with **⌘⇧P** on macOS. Run **zed: install dev extension** and select the folder containing `extension.toml`.
-3. Run **theme selector: toggle** and search for **Silkleaf**.
+1. Unzip the download. Move the entire `silkleaf-theme` folder somewhere you plan to keep it.
+2. Open the Command Palette in Zed (**⇧⌘P** on macOS) and run **zed: install dev extension**.
+3. Select the **silkleaf-theme** folder, even if `extension.toml` is greyed out. If you opened `themes`, go up one level.
+4. Run **theme selector: toggle** and search for `Silkleaf`. Select **Glow**, **Blush** or **Hush**.
 
-To update, replace the files in the installed folder and choose **Rebuild** in Extensions. To remove, select a different theme and uninstall the development extension before deleting its folder.
+To switch, reopen the theme selector. [Compare the three TSX samples and their colors](../../docs/PALETTE.md#zed-colors).
 
-For a JSON-only installation, follow the [alternative setup](../../docs/INSTALL.md#install-just-the-json). Use one installation method at a time.
+<details>
+<summary>Prefer a single JSON file?</summary>
 
-Only the [Zed package](../../packages/zed) is covered by its [MIT license](../../packages/zed/LICENSE).
+Copy `silkleaf-theme/themes/silkleaf.json` to `~/.config/zed/themes/` and restart Zed. Use only one installation method to avoid duplicate entries. See the [macOS instructions](../../docs/INSTALL.md#install-just-the-json) for custom directories and backups.
+
+</details>
+
+## Update or remove
+
+**Development extension.** Replace the files in the same folder and choose **Rebuild** in Extensions. To remove it, switch themes and uninstall the development extension before deleting its folder.
+
+**JSON file.** Replace the copied file to update it, or switch themes and remove that file to uninstall it. Restart Zed.
+
+The [MIT license](../../packages/zed/LICENSE) applies only to the [Zed extension](../../packages/zed).
+
+---
+
+[All apps](https://github.com/trucht/silkleaf#install) · [Palette](https://github.com/trucht/silkleaf/blob/main/docs/PALETTE.md) · [Report an issue](https://github.com/trucht/silkleaf/issues/new)

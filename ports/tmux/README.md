@@ -1,17 +1,31 @@
 # Silkleaf for tmux
 
-[Download for tmux](https://github.com/trucht/silkleaf/releases/latest/download/Silkleaf-tmux.zip) · Glow, Blush and Hush · Preview
+[Download the ZIP](https://github.com/trucht/silkleaf/releases/latest/download/Silkleaf-tmux.zip) · Preview · Glow, Blush and Hush
 
-![Silkleaf tmux color preview](preview.svg)
+![tmux status bars and window labels in Glow, Blush and Hush](preview.svg)
 
-## Install
+## Try Hush
 
-Unzip the archive and copy the three configuration files to `~/.config/tmux/`. Add this line after your existing theme settings in your tmux configuration.
+Unzip the archive. From a shell inside tmux, open the extracted folder and run the following command. It changes the status bar, pane borders, messages and copy mode on the current server.
+
+```sh
+tmux source-file "$PWD/silkleaf-hush.conf"
+```
+
+Replace `hush` with `glow` or `blush` to try another variant. A terminal with true color support gives the closest match.
+
+## Keep your choice
+
+Copy the three `.conf` files into `~/.config/tmux/`, creating the folder if needed. Add this line after any existing theme settings in your tmux configuration.
 
 ```tmux
 source-file ~/.config/tmux/silkleaf-hush.conf
 ```
 
-In a running tmux session, apply a variant with `tmux source-file ~/.config/tmux/silkleaf-hush.conf`. Substitute `glow` or `blush` to change the status bar, pane borders, messages and copy mode.
+## Remove
 
-To undo, remove the source line and restore your previous styles. A new server will use your original configuration.
+Remove the line and restore your previous styles. A new server will use your original configuration. For a running server, load your previous theme again to reset any styles it defines.
+
+---
+
+[All apps](https://github.com/trucht/silkleaf#install) · [Palette](https://github.com/trucht/silkleaf/blob/main/docs/PALETTE.md) · [Report an issue](https://github.com/trucht/silkleaf/issues/new)

@@ -1,5 +1,7 @@
 # Add a Silkleaf port
 
+[Sprout commands](docs/SPROUT.md) · [Palette](docs/PALETTE.md) · [Published apps](README.md#install)
+
 One role should mean the same thing in every app. Use `syntax.type` for types and `syntax.constant` for constants even when two roles share a HEX value in one variant.
 
 ## Create a template
@@ -58,7 +60,7 @@ A registered port has a lowercase, hyphenated directory name and exactly one `th
 
 1. Set the display name and independent version in `ports/<id>/manifest.json`. Keep `format` set to `files` for plain templates. An optional lowercase `folder` puts the three files under a directory in the ZIP.
 2. Replace the draft README with installation, switching and removal instructions. Include a link to the asset and `![Color preview](preview.svg)`. Add a sample in [the gallery generator](docs/ports.mjs) if the default palette sample does not reflect the application.
-3. Test all three variants. Change `status` to `preview` for early adopters or `available` for a supported port. Run `npm run sync:docs` to generate its preview and the download table.
+3. Test all three variants. Change `status` to `preview` for early adopters or `available` for a supported port. Run `npm run sync:docs` to refresh the [app directory](README.md#install), previews, [Zed colors](docs/PALETTE.md) and standalone iTerm2 presets.
 4. Run `npm run release:check` before submitting. The [release guide](docs/RELEASING.md) explains how new versions reach GitHub.
 
 ## Explore the preview ports

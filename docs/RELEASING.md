@@ -6,7 +6,7 @@ Each published port has its own version and installation guide in `ports/<id>/`.
 
 1. Edit the relevant templates or tokens. Bump the changed versions in the port manifests and the collection version in `package.json` using `major.minor.patch`.
 2. Run `npm run sync:zed` if the Zed version or theme changed. Keep the checked-in Zed extension in `packages/zed/`.
-3. Run `npm run sync:docs`. Review the README download table, TSX colors and individual port previews.
+3. Run `npm run sync:docs`. Review the README downloads, [Zed palette](PALETTE.md), app previews and individual presets in `ports/iterm2/presets/`. Commit the generated files together.
 4. Run the following with Node.js 22.2+ and Python 3.9+.
 
 ```sh
