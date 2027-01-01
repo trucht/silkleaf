@@ -1,0 +1,59 @@
+{
+  "name": "silkleaf-icons",
+  "displayName": "Silkleaf Icons",
+  "publisher": "trucht",
+  "version": "0.2.0",
+  "description": "Quiet pixel art for the Explorer. Bamboo folders with a conical hat, a shoot, a lotus and a panda in Glow, Blush and Hush.",
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "silkleaf",
+    "file icons",
+    "pixel art",
+    "bamboo",
+    "explorer"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/trucht/silkleaf.git",
+    "directory": "packages/vscode-icons"
+  },
+  "homepage": "https://github.com/trucht/silkleaf/tree/main/packages/vscode-icons",
+  "bugs": {
+    "url": "https://github.com/trucht/silkleaf/issues"
+  },
+  "galleryBanner": {
+    "color": "#122021",
+    "theme": "dark"
+  },
+  "icon": "icon.png",
+  "files": [
+    "icon.png",
+    "icons/**/*.svg",
+    "themes/*.json",
+    "README.md"
+  ],
+  "contributes": {
+    "iconThemes": [
+      {
+        "id": "silkleaf-icons-glow",
+        "label": "Silkleaf Icons Glow",
+        "path": "./themes/glow.json"
+      },
+      {
+        "id": "silkleaf-icons-blush",
+        "label": "Silkleaf Icons Blush",
+        "path": "./themes/blush.json"
+      },
+      {
+        "id": "silkleaf-icons-hush",
+        "label": "Silkleaf Icons Hush",
+        "path": "./themes/hush.json"
+      }
+    ]
+  }
+}

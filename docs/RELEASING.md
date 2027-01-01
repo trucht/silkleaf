@@ -41,3 +41,23 @@ grep '  Silkleaf-iTerm2.zip$' SHA256SUMS.txt | shasum -a 256 -c -
 ```
 
 Compare the result with the expected filename and `OK`. For older versions, open the specific release tag instead of using a latest link.
+
+## Release VS Code file icons separately
+
+Silkleaf Icons lives in [packages/vscode-icons](../packages/vscode-icons). Its version and tag are independent of the color themes. Keep the three icon theme IDs stable for existing workspaces.
+
+1. Update the icon package version, its README download link and the preview if the artwork changed. Run `npm run release:check` at the repository root.
+2. From `packages/vscode-icons`, package the reviewed version with the VS Code extension CLI. The preview in the packaged README points to the matching tag.
+
+```sh
+version=$(node -p "require('./package.json').version")
+tag="icons-v$version"
+out="../../release/$tag"
+mkdir -p "$out"
+npx --yes @vscode/vsce@4.1.1 package --no-dependencies --skip-license \
+  --baseImagesUrl "https://raw.githubusercontent.com/trucht/silkleaf/$tag/packages/vscode-icons/" \
+  --out "$out/silkleaf-icons-$version.vsix"
+(cd "$out" && shasum -a 256 "silkleaf-icons-$version.vsix" > SHA256SUMS.txt)
+```
+
+3. Test all three variants in VS Code. Once CI passes, create a GitHub release for the reviewed commit using the icon tag and attach the VSIX and checksum. Use `--latest=false` with `gh release create` to preserve the collection download links. Check the public files against the checksum and confirm that `releases/latest` still points to the collection.

@@ -18,6 +18,10 @@ Choose **Glow** for a light workspace, **Blush** for afternoon shade or **Hush**
 
 To switch later, press **⌘K**, then **⌘T** on macOS, or **Ctrl+K**, then **Ctrl+T** on Windows and Linux.
 
+## File icons
+
+[Silkleaf Icons](https://github.com/trucht/silkleaf/tree/main/packages/vscode-icons) adds pixel art to the Explorer. Install the separate icon pack and choose the matching variant under **Preferences: File Icon Theme**.
+
 ## Follow the system appearance
 
 Merge these settings into `settings.json` to switch from Glow to Hush when your system switches to dark mode. For softer shadows, use `Silkleaf Blush` as the dark theme.

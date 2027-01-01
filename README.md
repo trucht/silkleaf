@@ -33,7 +33,9 @@
 
 ## Install
 
-Download the theme for your app. Each file includes **Glow**, **Blush** and **Hush**.
+Download the color themes for your app. Each file includes **Glow**, **Blush** and **Hush**.
+
+**VS Code file icons** · [Preview and install Silkleaf Icons](packages/vscode-icons) separately to add pixel art to the Explorer.
 
 <!-- apps -->
 

@@ -1,0 +1,142 @@
+{
+  "iconDefinitions": {
+    "non-la": {
+      "iconPath": "../icons/glow/non-la.svg"
+    },
+    "bamboo-leaf": {
+      "iconPath": "../icons/glow/bamboo-leaf.svg"
+    },
+    "svg": {
+      "iconPath": "../icons/glow/svg.svg"
+    },
+    "bamboo": {
+      "iconPath": "../icons/glow/bamboo.svg"
+    },
+    "bamboo-open": {
+      "iconPath": "../icons/glow/bamboo-open.svg"
+    },
+    "json": {
+      "iconPath": "../icons/glow/json.svg"
+    },
+    "md": {
+      "iconPath": "../icons/glow/md.svg"
+    },
+    "ts": {
+      "iconPath": "../icons/glow/ts.svg"
+    },
+    "shoot": {
+      "iconPath": "../icons/glow/shoot.svg"
+    },
+    "lotus": {
+      "iconPath": "../icons/glow/lotus.svg"
+    },
+    "tsx": {
+      "iconPath": "../icons/glow/tsx.svg"
+    },
+    "css": {
+      "iconPath": "../icons/glow/css.svg"
+    },
+    "panda": {
+      "iconPath": "../icons/glow/panda.svg"
+    },
+    "page": {
+      "iconPath": "../icons/glow/page.svg"
+    },
+    "js": {
+      "iconPath": "../icons/glow/js.svg"
+    },
+    "jsx": {
+      "iconPath": "../icons/glow/jsx.svg"
+    },
+    "py": {
+      "iconPath": "../icons/glow/py.svg"
+    },
+    "sh": {
+      "iconPath": "../icons/glow/sh.svg"
+    },
+    "markup": {
+      "iconPath": "../icons/glow/markup.svg"
+    },
+    "img": {
+      "iconPath": "../icons/glow/img.svg"
+    },
+    "yml": {
+      "iconPath": "../icons/glow/yml.svg"
+    }
+  },
+  "folder": "bamboo",
+  "folderExpanded": "bamboo-open",
+  "rootFolder": "non-la",
+  "rootFolderExpanded": "non-la",
+  "folderNames": {
+    "assets": "bamboo-leaf",
+    "images": "bamboo-leaf",
+    "src": "shoot",
+    "components": "lotus",
+    "tests": "panda",
+    "test": "panda",
+    "__tests__": "panda",
+    "__test__": "panda",
+    "spec": "panda",
+    "specs": "panda"
+  },
+  "folderNamesExpanded": {
+    "assets": "bamboo-leaf",
+    "images": "bamboo-leaf",
+    "src": "shoot",
+    "components": "lotus",
+    "tests": "panda",
+    "test": "panda",
+    "__tests__": "panda",
+    "__test__": "panda",
+    "spec": "panda",
+    "specs": "panda"
+  },
+  "hidesExplorerArrows": false,
+  "file": "page",
+  "showLanguageModeIcons": true,
+  "fileExtensions": {
+    "ts": "ts",
+    "cts": "ts",
+    "mts": "ts",
+    "tsx": "tsx",
+    "js": "js",
+    "cjs": "js",
+    "mjs": "js",
+    "jsx": "jsx",
+    "json": "json",
+    "jsonc": "json",
+    "css": "css",
+    "scss": "css",
+    "less": "css",
+    "md": "md",
+    "mdx": "md",
+    "html": "markup",
+    "xml": "markup",
+    "py": "py",
+    "sh": "sh",
+    "zsh": "sh",
+    "svg": "svg",
+    "png": "img",
+    "webp": "img",
+    "jpeg": "img",
+    "jpg": "img",
+    "gif": "img",
+    "yaml": "yml",
+    "yml": "yml"
+  },
+  "languageIds": {
+    "typescript": "ts",
+    "typescriptreact": "tsx",
+    "javascript": "js",
+    "javascriptreact": "jsx",
+    "json": "json",
+    "jsonc": "json",
+    "css": "css",
+    "html": "markup",
+    "markdown": "md",
+    "python": "py",
+    "shellscript": "sh",
+    "yaml": "yml"
+  }
+}
